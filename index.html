@@ -420,7 +420,7 @@
           <div class="p-3.5 rounded-xl bg-night-6 border border-borderDark space-y-1">
             <div class="flex items-center gap-2">
               <span class="w-2 h-2 rounded-full bg-loss"></span>
-              <h4 class="text-xs font-bold text-white uppercase font-telemetry" data-i18n="hud_f1_title">Continuous Oscilloscope (2.5s)</h4>
+              <h3 class="text-xs font-bold text-white uppercase font-telemetry" data-i18n="hud_f1_title">Continuous Oscilloscope (2.5s)</h3>
             </div>
             <p class="text-xs text-gray-400 font-sans" data-i18n="hud_f1_desc">Traces throttle and brake with temporal persistence. Eliminates the "brake release cliff" of dumping the pedal immediately to 0%.</p>
           </div>
@@ -428,7 +428,7 @@
           <div class="p-3.5 rounded-xl bg-night-6 border border-borderDark space-y-1">
             <div class="flex items-center gap-2">
               <span class="w-2 h-2 rounded-full bg-brand"></span>
-              <h4 class="text-xs font-bold text-white uppercase font-telemetry" data-i18n="hud_f2_title">Trail Braking Detection</h4>
+              <h3 class="text-xs font-bold text-white uppercase font-telemetry" data-i18n="hud_f2_title">Trail Braking Detection</h3>
             </div>
             <p class="text-xs text-gray-400 font-sans" data-i18n="hud_f2_desc">Dynamically lights up when maintaining 10% to 60% brake pressure while feeding in steering lock toward the apex.</p>
           </div>
@@ -436,10 +436,9 @@
           <div class="p-3.5 rounded-xl bg-night-6 border border-borderDark space-y-1">
             <div class="flex items-center gap-2">
               <span class="w-2 h-2 rounded-full bg-comp"></span>
-              <h4 class="text-xs font-bold text-white uppercase font-telemetry" data-i18n="hud_f3_title">Pit Radio & Pep Control</h4>
+              <h3 class="text-xs font-bold text-white uppercase font-telemetry" data-i18n="hud_f3_title">Pit Radio & Pep Control</h3>
             </div>
-            <p class="text-xs text-gray-400 font-sans" data-i18n="hud_f3_desc">Volume level and quick mute hotkey (M) to silence or resume voice feedback on the fly.</kbd>) para silenciar o reactivar los avisos de voz al vuelo.
-            </p>
+            <p class="text-xs text-gray-400 font-sans" data-i18n="hud_f3_desc">Volume level and quick mute hotkey (M) to silence or resume voice feedback on the fly.</p>
           </div>
         </div>
 
@@ -674,22 +673,22 @@
       <div class="space-y-3 text-xs">
         
         <div class="p-3.5 rounded-xl bg-night-6 border border-borderDark space-y-1">
-          <h4 class="font-bold text-white text-sm" data-i18n="faq_q1">Does it affect game FPS while driving?</h4>
+          <h3 class="font-bold text-white text-sm" data-i18n="faq_q1">Does it affect game FPS while driving?</h3>
           <p class="text-gray-400 leading-relaxed" data-i18n="faq_a1">No. While driving, only the native Go binary (idoracing-launcher) runs, consuming under 15MB of RAM and virtually 0% CPU. The web UI and Python analysis backend only run when you open them in the garage.</p>
         </div>
 
         <div class="p-3.5 rounded-xl bg-night-6 border border-borderDark space-y-1">
-          <h4 class="font-bold text-white text-sm" data-i18n="faq_q2">Does it replace a data engineer or MoTeC?</h4>
+          <h3 class="font-bold text-white text-sm" data-i18n="faq_q2">Does it replace a data engineer or MoTeC?</h3>
           <p class="text-gray-400 leading-relaxed" data-i18n="faq_a2">It isn't meant to be a 300-channel aerospace suite like MoTeC i2 Pro. Its goal is to give you actionable answers within 10 seconds of finishing a stint: showing which corner costs you time, whether you braked early or lacked trail braking, with zero complex worksheet setup.</p>
         </div>
 
         <div class="p-3.5 rounded-xl bg-night-6 border border-borderDark space-y-1">
-          <h4 class="font-bold text-white text-sm" data-i18n="faq_q3">Does it work locally and offline?</h4>
+          <h3 class="font-bold text-white text-sm" data-i18n="faq_q3">Does it work locally and offline?</h3>
           <p class="text-gray-400 leading-relaxed" data-i18n="faq_a3">Yes. Recording, the pedal HUD oscilloscope, Moza shift lights, and trackside voice cues run 100% locally and offline. For garage debriefs, you can connect a free local model via Ollama (qwen2.5, llama3) without sending data to external servers.</p>
         </div>
 
         <div class="p-3.5 rounded-xl bg-night-6 border border-borderDark space-y-1">
-          <h4 class="font-bold text-white text-sm" data-i18n="faq_q4">Which steering wheels and pedals are supported?</h4>
+          <h3 class="font-bold text-white text-sm" data-i18n="faq_q4">Which steering wheels and pedals are supported?</h3>
           <p class="text-gray-400 leading-relaxed" data-i18n="faq_a4">Any hardware. The recorder reads physics directly from the simulator (brake, throttle, steering, gears), working with load-cell pedals, potentiometers, or gamepads. The USB serial RPM shift-lights module specifically targets Moza Racing wheelbases on Linux.</p>
         </div>
 
