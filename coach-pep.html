@@ -1,17 +1,17 @@
 <!DOCTYPE html>
-<html lang="es" class="scroll-smooth">
+<html lang="en" class="scroll-smooth">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Pep: Spotter e Ingeniero de Carrera · IdoRacing Analytics</title>
-  <meta name="description" content="Guía de Pep, el spotter de radio y asistente técnico offline de IdoRacing: avisos de frenada, velocidad de vértice y debriefing de stint.">
+  <title>Pep: Trackside Radio Spotter & Race Engineer · IdoRacing Analytics</title>
+  <meta name="description" content="Guide to Pep, IdoRacing's offline radio spotter and technical race engineer: braking deltas, apex speed cues, and post-stint debriefing.">
   <link rel="canonical" href="https://idoracing.github.io/coach-pep.html">
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
   
   <meta property="og:type" content="article">
   <meta property="og:url" content="https://idoracing.github.io/coach-pep.html">
-  <meta property="og:title" content="Pep: Spotter e Ingeniero de Carrera · IdoRacing Analytics">
-  <meta property="og:description" content="Avisos acústicos en directo por radio a 250m de curva sin apartar los ojos de la trazada. 100% offline y sin suscripciones.">
+  <meta property="og:title" content="Pep: Trackside Radio Spotter & Race Engineer · IdoRacing Analytics">
+  <meta property="og:description" content="Live pit-wall radio audio cues 250m before corners without taking your eyes off the racing line. 100% offline and subscription-free.">
 
   <!-- Google Fonts & Tailwind -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -70,20 +70,24 @@
             <span class="font-brand text-lg tracking-wider text-white font-black italic">IDORACING</span>
             <span class="text-xs font-bold text-brand font-telemetry tracking-widest uppercase">ANALYTICS</span>
           </div>
-          <span class="text-[9px] text-gray-400 font-telemetry -mt-0.5">Telemetría y Asistencia Técnica · SimRacing</span>
+          <span class="text-[9px] text-gray-400 font-telemetry -mt-0.5" data-i18n="header_slogan">Telemetry & Trackside Engineering · SimRacing</span>
         </div>
       </a>
 
       <nav class="hidden md:flex items-center gap-1 bg-night-8 p-1 rounded-xl border border-white/5 text-xs font-semibold">
-        <a href="index.html" class="px-3 py-1.5 rounded-lg text-gray-300 hover:text-white hover:bg-white/[0.04] transition">Inicio</a>
-        <a href="methodology.html" class="px-3 py-1.5 rounded-lg text-gray-300 hover:text-white hover:bg-white/[0.04] transition">¿Cómo ayuda a mejorar?</a>
-        <a href="hud.html" class="px-3 py-1.5 rounded-lg text-gray-300 hover:text-white hover:bg-white/[0.04] transition">HUD Pedales</a>
-        <a href="launcher.html" class="px-3 py-1.5 rounded-lg text-gray-300 hover:text-white hover:bg-white/[0.04] transition">Launcher & Config</a>
-        <a href="coach-pep.html" class="px-3 py-1.5 rounded-lg text-brand bg-brand/10 border border-brand/20 transition">Pep Spotter</a>
-        <a href="index.html#download" class="px-3 py-1.5 rounded-lg text-gray-300 hover:text-white hover:bg-white/[0.04] transition">Descargas</a>
+        <a href="index.html" class="px-3 py-1.5 rounded-lg text-gray-300 hover:text-white hover:bg-white/[0.04] transition" data-i18n="nav_home">Home</a>
+        <a href="methodology.html" class="px-3 py-1.5 rounded-lg text-gray-300 hover:text-white hover:bg-white/[0.04] transition" data-i18n="nav_improve">How to Improve</a>
+        <a href="hud.html" class="px-3 py-1.5 rounded-lg text-gray-300 hover:text-white hover:bg-white/[0.04] transition" data-i18n="nav_hud">Pedal HUD</a>
+        <a href="launcher.html" class="px-3 py-1.5 rounded-lg text-gray-300 hover:text-white hover:bg-white/[0.04] transition" data-i18n="nav_launcher">Launcher & Config</a>
+        <a href="coach-pep.html" class="px-3 py-1.5 rounded-lg text-brand bg-brand/10 border border-brand/20 transition" data-i18n="nav_pep">Pep Spotter</a>
+        <a href="index.html#download" class="px-3 py-1.5 rounded-lg text-gray-300 hover:text-white hover:bg-white/[0.04] transition" data-i18n="nav_download">Downloads</a>
       </nav>
 
       <div class="flex items-center gap-2.5">
+        <div class="flex items-center bg-night-8 p-0.5 rounded-lg border border-borderDark text-[11px] font-telemetry font-bold">
+          <button id="lang-en" onclick="setLang('en', true)" class="px-2 py-0.5 rounded transition bg-brand/20 text-brand">EN</button>
+          <button id="lang-es" onclick="setLang('es', true)" class="px-2 py-0.5 rounded transition text-gray-400 hover:text-white">ES</button>
+        </div>
         <a href="https://github.com/idoracing/idoracing" target="_blank" rel="noopener noreferrer" 
            class="flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-night-8 hover:bg-[#1A2030] text-gray-200 border border-borderDark text-xs font-semibold transition">
           <svg class="w-4 h-4 text-gray-300" fill="currentColor" viewBox="0 0 24 24"><path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
@@ -99,17 +103,17 @@
     <!-- Title & Context -->
     <div class="space-y-3">
       <div class="inline-flex items-center gap-2 px-2.5 py-1 rounded-full bg-brand/10 border border-brand/20 text-brand text-xs font-telemetry">
-        <span>RADIO DE PISTA OFFLINE</span>
+        <span data-i18n="b1">OFFLINE PIT RADIO</span>
         <span>·</span>
-        <span>AVISOS A 250 METROS</span>
+        <span data-i18n="b2">250-METER CUES</span>
         <span>·</span>
-        <span>INGENIERO EN GARAGE</span>
+        <span data-i18n="b3">GARAGE ENGINEER</span>
       </div>
-      <h1 class="text-3xl sm:text-4xl font-black font-brand italic text-white tracking-wide">
-        Pep: Tu Spotter e Ingeniero de Pista en la Radio
+      <h1 class="text-3xl sm:text-4xl font-black font-brand italic text-white tracking-wide" data-i18n="hero_title">
+        Pep: Your Trackside Radio Spotter & Race Engineer
       </h1>
-      <p class="text-base text-gray-400 leading-relaxed font-sans">
-        A 250 km/h en Spa o Nürburgring no puedes apartar los ojos del punto de frenada para mirar números en una pantalla. Pep te habla directamente por radio como un copiloto profesional.
+      <p class="text-base text-gray-400 leading-relaxed font-sans" data-i18n="hero_desc">
+        At 250 km/h into Spa or Nürburgring, you can't take your eyes off the braking marker to read numbers on a screen. Pep speaks directly over your pit radio like a real motorsport engineer.
       </p>
     </div>
 
@@ -120,9 +124,9 @@
         <div class="w-9 h-9 rounded-lg bg-brand/10 border border-brand/20 flex items-center justify-center text-brand font-bold">
           <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 11a7 7 0 01-7 7m0 0a7 7 0 01-7-7m7 7v4m0 0H8m4 0h4m-4-8a3 3 0 100-6 3 3 0 000 6z"/></svg>
         </div>
-        <h3 class="text-base font-bold text-white font-sans">Cero Distracción Visual</h3>
-        <p class="text-xs text-gray-400 leading-relaxed">
-          Los avisos son de audio puro por tus auriculares. Mantén el 100% de tu concentración en los carteles de metro, los bordillos y el tráfico de carrera.
+        <h3 class="text-base font-bold text-white font-sans" data-i18n="p1_title">Zero Visual Distraction</h3>
+        <p class="text-xs text-gray-400 leading-relaxed" data-i18n="p1_desc">
+          Pure audio cues over your headset. Keep 100% of your visual focus on braking boards, apex kerbs, and surrounding race traffic.
         </p>
       </div>
 
@@ -130,9 +134,9 @@
         <div class="w-9 h-9 rounded-lg bg-gain/10 border border-gain/20 flex items-center justify-center text-gain font-bold">
           <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
         </div>
-        <h3 class="text-base font-bold text-white font-sans">Avisos a 250 Metros</h3>
-        <p class="text-xs text-gray-400 leading-relaxed">
-          Pep calcula tu velocidad y distancia en pista para emitir la recomendación justo antes de que llegues a la zona de frenada o al punto ciego de la curva.
+        <h3 class="text-base font-bold text-white font-sans" data-i18n="p2_title">250-Meter Advance Cues</h3>
+        <p class="text-xs text-gray-400 leading-relaxed" data-i18n="p2_desc">
+          Pep tracks your live track position and triggers recommendations right before you reach the braking zone or blind turn-in point.
         </p>
       </div>
 
@@ -140,9 +144,9 @@
         <div class="w-9 h-9 rounded-lg bg-comp/10 border border-comp/20 flex items-center justify-center text-comp font-bold">
           <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"/></svg>
         </div>
-        <h3 class="text-base font-bold text-white font-sans">100% Offline y Privado</h3>
-        <p class="text-xs text-gray-400 leading-relaxed">
-          Funciona de forma autónoma con los clips pregrabados del repositorio. Cero latencia de red, sin depender de servicios en la nube caídos y con tu backend apagado.
+        <h3 class="text-base font-bold text-white font-sans" data-i18n="p3_title">100% Offline & Private</h3>
+        <p class="text-xs text-gray-400 leading-relaxed" data-i18n="p3_desc">
+          Runs autonomously using local pre-recorded voice clips. Zero network latency, no cloud dependencies, and works even with the web backend turned off.
         </p>
       </div>
 
@@ -150,33 +154,33 @@
 
     <!-- Radio Spotter In-Action Examples -->
     <section class="space-y-4">
-      <h2 class="text-xl sm:text-2xl font-bold font-brand italic text-white">
-        Qué te dice Pep en Pista: Ejemplos Reales
+      <h2 class="text-xl sm:text-2xl font-bold font-brand italic text-white" data-i18n="s1_title">
+        What Pep Tells You on Track: Real Examples
       </h2>
 
       <div class="space-y-3 font-telemetry text-xs">
         
         <div class="p-4 rounded-xl bg-night-6 border border-borderDark flex items-start gap-3">
-          <span class="px-2 py-0.5 rounded bg-loss/10 text-loss font-bold uppercase shrink-0">Frenada</span>
+          <span class="px-2 py-0.5 rounded bg-loss/10 text-loss font-bold uppercase shrink-0" data-i18n="ex1_tag">Braking</span>
           <div>
-            <p class="text-white font-semibold">"Curva 1: Frenaste 8 metros antes de tu referencia"</p>
-            <p class="text-gray-400 mt-0.5">Te avisa de que has sido conservador en la frenada y has cedido casi dos décimas en la aproximación.</p>
+            <p class="text-white font-semibold" data-i18n="ex1_q">"Turn 1: You braked 8 meters earlier than your reference"</p>
+            <p class="text-gray-400 mt-0.5" data-i18n="ex1_d">Alerts you that you were overly conservative on entry and gave up nearly two tenths in the braking zone.</p>
           </div>
         </div>
 
         <div class="p-4 rounded-xl bg-night-6 border border-borderDark flex items-start gap-3">
-          <span class="px-2 py-0.5 rounded bg-brand/10 text-brand font-bold uppercase shrink-0">Vértice</span>
+          <span class="px-2 py-0.5 rounded bg-brand/10 text-brand font-bold uppercase shrink-0" data-i18n="ex2_tag">Apex</span>
           <div>
-            <p class="text-white font-semibold">"Buena rotación en apex, velocidad mínima +4 km/h"</p>
-            <p class="text-gray-400 mt-0.5">Confirma que la descompresión progresiva del freno metió el morro en el vértice sin arrastrar neumáticos.</p>
+            <p class="text-white font-semibold" data-i18n="ex2_q">"Great apex rotation, minimum speed +4 km/h"</p>
+            <p class="text-gray-400 mt-0.5" data-i18n="ex2_d">Confirms that progressive brake release tucked the nose into the apex without scrubbing the front tyres.</p>
           </div>
         </div>
 
         <div class="p-4 rounded-xl bg-night-6 border border-borderDark flex items-start gap-3">
-          <span class="px-2 py-0.5 rounded bg-yellow-400/10 text-yellow-400 font-bold uppercase shrink-0">Presiones</span>
+          <span class="px-2 py-0.5 rounded bg-yellow-400/10 text-yellow-400 font-bold uppercase shrink-0" data-i18n="ex3_tag">Pressures</span>
           <div>
-            <p class="text-white font-semibold">"Atención: Presión delantera izquierda subiendo a 27.3 psi"</p>
-            <p class="text-gray-400 mt-0.5">En Assetto Corsa Competizione la ventana óptima es de 26.5 a 27.0 psi. Superar los 27.1 psi reduce la huella de contacto y causa sobrecalentamiento.</p>
+            <p class="text-white font-semibold" data-i18n="ex3_q">"Warning: Front-left tyre pressure climbing to 27.3 psi"</p>
+            <p class="text-gray-400 mt-0.5" data-i18n="ex3_d">In Assetto Corsa Competizione, the optimal grip window is 26.5 to 27.0 psi. Exceeding 27.1 psi shrinks the contact patch and causes overheating.</p>
           </div>
         </div>
 
@@ -186,44 +190,44 @@
     <!-- Post-Stint Debriefing (Garage) -->
     <section class="p-6 rounded-2xl bg-night-6 border border-borderDark space-y-4">
       <div class="flex items-center gap-2.5">
-        <span class="text-brand font-telemetry text-sm font-bold">// INGENIERO EN EL BOX</span>
+        <span class="text-brand font-telemetry text-sm font-bold" data-i18n="s2_tag">// GARAGE DEBRIEF</span>
         <span class="text-gray-600">·</span>
-        <h2 class="text-lg font-bold text-white font-brand italic">
-          Debriefing de Stint al volver al Garaje
+        <h2 class="text-lg font-bold text-white font-brand italic" data-i18n="s2_title">
+          Post-Stint Debriefing Back in the Garage
         </h2>
       </div>
 
-      <p class="text-xs sm:text-sm text-gray-300 leading-relaxed">
-        Al terminar tu tanda y entrar en el pit-lane, puedes pedirle a Pep un resumen ejecutivo de tu sesión. Pep analiza todas las curvas de tu mejor vuelta frente a la vuelta óptima teórica y te resume en lenguaje natural los puntos clave donde ganar tiempo:
+      <p class="text-xs sm:text-sm text-gray-300 leading-relaxed" data-i18n="s2_p1">
+        Once you finish your stint and return to the pit lane, you can ask Pep for an executive debrief of your session. Pep compares every corner of your fastest lap against the theoretical optimal lap and summarizes where to find laptime in plain language:
       </p>
 
-      <blockquote class="p-4 rounded-xl bg-night-8 border-l-2 border-brand text-xs sm:text-sm text-gray-300 italic font-sans leading-relaxed">
-        "Has completado 12 vueltas. Tu mejor tiempo ha sido 2:18.420, pero tu vuelta teórica por sectores es 2:17.810. La mayor pérdida está concentrada en Les Combes (-0.28s por acantilado de freno soltando de golpe) y en Blanchimont (-0.15s por levantar gas innecesariamente al 85%). Con corregir el trail braking en la T7 tienes medio segundo garantizado."
+      <blockquote class="p-4 rounded-xl bg-night-8 border-l-2 border-brand text-xs sm:text-sm text-gray-300 italic font-sans leading-relaxed" data-i18n="s2_quote">
+        "You completed 12 laps. Best lap was 2:18.420, while your theoretical optimal across sectors is 2:17.810. Major time loss is concentrated at Les Combes (-0.28s due to an abrupt brake release cliff) and Blanchimont (-0.15s from lifting throttle to 85%). Smoothing your trail braking into T7 alone guarantees half a second."
       </blockquote>
 
-      <p class="text-xs text-gray-400 font-telemetry">
-        Soporte para modelos locales en tu PC con <strong>Ollama</strong> (DeepSeek-R1, Llama 3) para mantener el 100% de tus datos privados, o conectores para APIs remotas.
+      <p class="text-xs text-gray-400 font-telemetry" data-i18n="s2_p2">
+        Supports local LLMs running on your PC via Ollama (DeepSeek-R1, Llama 3) for 100% data privacy, as well as optional remote API connectors.
       </p>
     </section>
 
     <!-- Controls & Hotkeys -->
     <section class="space-y-3">
-      <h2 class="text-xl font-bold font-brand italic text-white">
-        Controles de Pep
+      <h2 class="text-xl font-bold font-brand italic text-white" data-i18n="s3_title">
+        Pep Controls
       </h2>
       <div class="p-4 rounded-xl bg-night-6 border border-borderDark text-xs font-telemetry text-gray-300 space-y-2">
-        <p><strong class="text-white">Tecla de Mute instantáneo:</strong> Pulsa <kbd class="px-2 py-0.5 rounded bg-night-8 border border-white/10 text-brand">M</kbd> en cualquier momento para silenciar o reactivar la voz de Pep durante la tanda.</p>
-        <p><strong class="text-white">Ajuste de Volumen:</strong> Configurable desde el panel web de IdoRacing o en <code class="text-gray-300">idoracing-launcher.json</code> bajo la clave <code class="text-brand">audio.volume</code>.</p>
+        <p data-i18n="s3_p1">Instant Mute Hotkey: Press M at any time to mute or unmute Pep's voice during a stint.</p>
+        <p data-i18n="s3_p2">Volume Control: Configurable from the IdoRacing web UI or inside idoracing-launcher.json under audio.volume.</p>
       </div>
     </section>
 
     <!-- Bottom Navigation CTA -->
     <div class="pt-8 border-t border-borderDark/40 flex flex-col sm:flex-row items-center justify-between gap-4">
       <a href="launcher.html" class="text-xs text-brand hover:text-brand-light font-semibold flex items-center gap-1.5 transition">
-        <span>&larr; Ver guía de IdoRacing Launcher</span>
+        <span data-i18n="cta_prev">&larr; View IdoRacing Launcher Guide</span>
       </a>
       <a href="methodology.html" class="px-4 py-2 rounded-xl bg-night-8 hover:bg-night-6 border border-borderDark text-xs font-bold text-white transition flex items-center gap-2">
-        <span>Metodología de Pilotaje e Ingeniería &rarr;</span>
+        <span data-i18n="cta_next">Driving & Engineering Methodology &rarr;</span>
       </a>
     </div>
 
@@ -235,7 +239,7 @@
       <div class="flex items-center gap-2">
         <span class="font-brand text-sm italic text-white font-bold">IDORACING</span>
         <span>·</span>
-        <span>Código Abierto bajo Licencia MIT</span>
+        <span data-i18n="footer_license">Open Source under MIT License</span>
       </div>
       <div class="flex items-center gap-4">
         <a href="https://github.com/idoracing/idoracing" class="hover:text-brand transition">GitHub</a>
@@ -244,5 +248,127 @@
     </div>
   </footer>
 
+  <script>
+    const i18nTexts = {
+      en: {
+        header_slogan: "Telemetry & Trackside Engineering · SimRacing",
+        nav_home: "Home",
+        nav_improve: "How to Improve",
+        nav_hud: "Pedal HUD",
+        nav_launcher: "Launcher & Config",
+        nav_pep: "Pep Spotter",
+        nav_download: "Downloads",
+        b1: "OFFLINE PIT RADIO",
+        b2: "250-METER CUES",
+        b3: "GARAGE ENGINEER",
+        hero_title: "Pep: Your Trackside Radio Spotter & Race Engineer",
+        hero_desc: "At 250 km/h into Spa or Nürburgring, you can't take your eyes off the braking marker to read numbers on a screen. Pep speaks directly over your pit radio like a real motorsport engineer.",
+        p1_title: "Zero Visual Distraction",
+        p1_desc: "Pure audio cues over your headset. Keep 100% of your visual focus on braking boards, apex kerbs, and surrounding race traffic.",
+        p2_title: "250-Meter Advance Cues",
+        p2_desc: "Pep tracks your live track position and triggers recommendations right before you reach the braking zone or blind turn-in point.",
+        p3_title: "100% Offline & Private",
+        p3_desc: "Runs autonomously using local pre-recorded voice clips. Zero network latency, no cloud dependencies, and works even with the web backend turned off.",
+        s1_title: "What Pep Tells You on Track: Real Examples",
+        ex1_tag: "Braking",
+        ex1_q: "\"Turn 1: You braked 8 meters earlier than your reference\"",
+        ex1_d: "Alerts you that you were overly conservative on entry and gave up nearly two tenths in the braking zone.",
+        ex2_tag: "Apex",
+        ex2_q: "\"Great apex rotation, minimum speed +4 km/h\"",
+        ex2_d: "Confirms that progressive brake release tucked the nose into the apex without scrubbing the front tyres.",
+        ex3_tag: "Pressures",
+        ex3_q: "\"Warning: Front-left tyre pressure climbing to 27.3 psi\"",
+        ex3_d: "In Assetto Corsa Competizione, the optimal grip window is 26.5 to 27.0 psi. Exceeding 27.1 psi shrinks the contact patch and causes overheating.",
+        s2_tag: "// GARAGE DEBRIEF",
+        s2_title: "Post-Stint Debriefing Back in the Garage",
+        s2_p1: "Once you finish your stint and return to the pit lane, you can ask Pep for an executive debrief of your session. Pep compares every corner of your fastest lap against the theoretical optimal lap and summarizes where to find laptime in plain language:",
+        s2_quote: "\"You completed 12 laps. Best lap was 2:18.420, while your theoretical optimal across sectors is 2:17.810. Major time loss is concentrated at Les Combes (-0.28s due to an abrupt brake release cliff) and Blanchimont (-0.15s from lifting throttle to 85%). Smoothing your trail braking into T7 alone guarantees half a second.\"",
+        s2_p2: "Supports local LLMs running on your PC via Ollama (DeepSeek-R1, Llama 3) for 100% data privacy, as well as optional remote API connectors.",
+        s3_title: "Pep Controls",
+        s3_p1: "Instant Mute Hotkey: Press M at any time to mute or unmute Pep's voice during a stint.",
+        s3_p2: "Volume Control: Configurable from the IdoRacing web UI or inside idoracing-launcher.json under audio.volume.",
+        cta_prev: "← View IdoRacing Launcher Guide",
+        cta_next: "Driving & Engineering Methodology →",
+        footer_license: "Open Source under MIT License"
+      },
+      es: {
+        header_slogan: "Telemetría y Asistencia Técnica · SimRacing",
+        nav_home: "Inicio",
+        nav_improve: "¿Cómo ayuda a mejorar?",
+        nav_hud: "HUD Pedales",
+        nav_launcher: "Launcher & Config",
+        nav_pep: "Pep Spotter",
+        nav_download: "Descargas",
+        b1: "RADIO DE PISTA OFFLINE",
+        b2: "AVISOS A 250 METROS",
+        b3: "INGENIERO EN GARAJE",
+        hero_title: "Pep: Tu Spotter e Ingeniero de Pista en la Radio",
+        hero_desc: "A 250 km/h en Spa o Nürburgring no puedes apartar los ojos del punto de frenada para mirar números en una pantalla. Pep te habla directamente por radio como un copiloto profesional.",
+        p1_title: "Cero Distracción Visual",
+        p1_desc: "Los avisos son de audio puro por tus auriculares. Mantén el 100% de tu concentración en los carteles de metro, los bordillos y el tráfico de carrera.",
+        p2_title: "Avisos a 250 Metros",
+        p2_desc: "Pep calcula tu velocidad y distancia en pista para emitir la recomendación justo antes de que llegues a la zona de frenada o al punto ciego de la curva.",
+        p3_title: "100% Offline y Privado",
+        p3_desc: "Funciona de forma autónoma con los clips pregrabados del repositorio. Cero latencia de red, sin depender de servicios en la nube caídos y con tu backend apagado.",
+        s1_title: "Qué te dice Pep en Pista: Ejemplos Reales",
+        ex1_tag: "Frenada",
+        ex1_q: "\"Curva 1: Frenaste 8 metros antes de tu referencia\"",
+        ex1_d: "Te avisa de que has sido conservador en la frenada y has cedido casi dos décimas en la aproximación.",
+        ex2_tag: "Vértice",
+        ex2_q: "\"Buena rotación en apex, velocidad mínima +4 km/h\"",
+        ex2_d: "Confirma que la descompresión progresiva del freno metió el morro en el vértice sin arrastrar neumáticos.",
+        ex3_tag: "Presiones",
+        ex3_q: "\"Atención: Presión delantera izquierda subiendo a 27.3 psi\"",
+        ex3_d: "En Assetto Corsa Competizione la ventana óptima es de 26.5 a 27.0 psi. Superar los 27.1 psi reduce la huella de contacto y causa sobrecalentamiento.",
+        s2_tag: "// INGENIERO EN EL BOX",
+        s2_title: "Debriefing de Stint al volver al Garaje",
+        s2_p1: "Al terminar tu tanda y entrar en el pit-lane, puedes pedirle a Pep un resumen ejecutivo de tu sesión. Pep analiza todas las curvas de tu mejor vuelta frente a la vuelta óptima teórica y te resume en lenguaje natural los puntos clave donde ganar tiempo:",
+        s2_quote: "\"Has completado 12 vueltas. Tu mejor tiempo ha sido 2:18.420, pero tu vuelta teórica por sectores es 2:17.810. La mayor pérdida está concentrada en Les Combes (-0.28s por acantilado de freno soltando de golpe) y en Blanchimont (-0.15s por levantar gas innecesariamente al 85%). Con corregir el trail braking en la T7 tienes medio segundo garantizado.\"",
+        s2_p2: "Soporte para modelos locales en tu PC con Ollama (DeepSeek-R1, Llama 3) para mantener el 100% de tus datos privados, o conectores para APIs remotas.",
+        s3_title: "Controles de Pep",
+        s3_p1: "Tecla de Mute instantáneo: Pulsa M en cualquier momento para silenciar o reactivar la voz de Pep durante la tanda.",
+        s3_p2: "Ajuste de Volumen: Configurable desde el panel web de IdoRacing o en idoracing-launcher.json bajo la clave audio.volume.",
+        cta_prev: "← Ver guía de IdoRacing Launcher",
+        cta_next: "Metodología de Pilotaje e Ingeniería →",
+        footer_license: "Código Abierto bajo Licencia MIT"
+      }
+    };
+
+    function detectInitialLang() {
+      try {
+        const saved = localStorage.getItem('idoracing_lang');
+        if (saved === 'en' || saved === 'es') return saved;
+      } catch (e) {}
+      const navLang = (navigator.language || navigator.userLanguage || 'en').toLowerCase();
+      return navLang.startsWith('es') ? 'es' : 'en';
+    }
+
+    function setLang(lang, savePreference = false) {
+      if (savePreference) {
+        try { localStorage.setItem('idoracing_lang', lang); } catch (e) {}
+      }
+      const dict = i18nTexts[lang];
+      if (!dict) return;
+
+      document.querySelectorAll('[data-i18n]').forEach(el => {
+        const key = el.getAttribute('data-i18n');
+        if (dict[key]) el.innerText = dict[key];
+      });
+
+      const esBtn = document.getElementById('lang-es');
+      const enBtn = document.getElementById('lang-en');
+      if (lang === 'es') {
+        esBtn.className = 'px-2 py-0.5 rounded transition bg-brand/20 text-brand';
+        enBtn.className = 'px-2 py-0.5 rounded transition text-gray-400 hover:text-white';
+        document.documentElement.lang = 'es';
+      } else {
+        enBtn.className = 'px-2 py-0.5 rounded transition bg-brand/20 text-brand';
+        esBtn.className = 'px-2 py-0.5 rounded transition text-gray-400 hover:text-white';
+        document.documentElement.lang = 'en';
+      }
+    }
+
+    setLang(detectInitialLang());
+  </script>
 </body>
 </html>

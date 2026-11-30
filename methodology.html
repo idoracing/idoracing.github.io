@@ -1,17 +1,17 @@
 <!DOCTYPE html>
-<html lang="es" class="scroll-smooth">
+<html lang="en" class="scroll-smooth">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Cómo te ayuda IdoRacing a mejorar · Metodología e Ingeniería</title>
-  <meta name="description" content="Aprende cómo IdoRacing desglosa cada curva en 4 fases objetivas (frenada, trail braking, vértice y tracción) para encontrar décimas reales en pista.">
+  <title>How IdoRacing Helps You Improve · Engineering Methodology</title>
+  <meta name="description" content="Learn how IdoRacing decomposes every corner into 4 objective phases (braking, trail braking, apex, and traction) to find real tenths on track.">
   <link rel="canonical" href="https://idoracing.github.io/methodology.html">
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
   
   <meta property="og:type" content="article">
   <meta property="og:url" content="https://idoracing.github.io/methodology.html">
-  <meta property="og:title" content="Cómo te ayuda IdoRacing a mejorar · Metodología e Ingeniería">
-  <meta property="og:description" content="Desglose por fases de curva, diagnóstico en metros y presiones de neumáticos. Telemetría honesta sin datos inventados.">
+  <meta property="og:title" content="How IdoRacing Helps You Improve · Engineering Methodology">
+  <meta property="og:description" content="Corner phase breakdown, distance diagnostics in meters, and dynamic tyre pressure targets. Honest telemetry with zero fabricated data.">
 
   <!-- Google Fonts & Tailwind -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -70,20 +70,24 @@
             <span class="font-brand text-lg tracking-wider text-white font-black italic">IDORACING</span>
             <span class="text-xs font-bold text-brand font-telemetry tracking-widest uppercase">ANALYTICS</span>
           </div>
-          <span class="text-[9px] text-gray-400 font-telemetry -mt-0.5">Telemetría y Asistencia Técnica · SimRacing</span>
+          <span class="text-[9px] text-gray-400 font-telemetry -mt-0.5" data-i18n="header_slogan">Telemetry & Trackside Engineering · SimRacing</span>
         </div>
       </a>
 
       <nav class="hidden md:flex items-center gap-1 bg-night-8 p-1 rounded-xl border border-white/5 text-xs font-semibold">
-        <a href="index.html" class="px-3 py-1.5 rounded-lg text-gray-300 hover:text-white hover:bg-white/[0.04] transition">Inicio</a>
-        <a href="methodology.html" class="px-3 py-1.5 rounded-lg text-brand bg-brand/10 border border-brand/20 transition">¿Cómo ayuda a mejorar?</a>
-        <a href="hud.html" class="px-3 py-1.5 rounded-lg text-gray-300 hover:text-white hover:bg-white/[0.04] transition">HUD Pedales</a>
-        <a href="launcher.html" class="px-3 py-1.5 rounded-lg text-gray-300 hover:text-white hover:bg-white/[0.04] transition">Launcher & Config</a>
-        <a href="coach-pep.html" class="px-3 py-1.5 rounded-lg text-gray-300 hover:text-white hover:bg-white/[0.04] transition">Pep Spotter</a>
-        <a href="index.html#download" class="px-3 py-1.5 rounded-lg text-gray-300 hover:text-white hover:bg-white/[0.04] transition">Descargas</a>
+        <a href="index.html" class="px-3 py-1.5 rounded-lg text-gray-300 hover:text-white hover:bg-white/[0.04] transition" data-i18n="nav_home">Home</a>
+        <a href="methodology.html" class="px-3 py-1.5 rounded-lg text-brand bg-brand/10 border border-brand/20 transition" data-i18n="nav_improve">How to Improve</a>
+        <a href="hud.html" class="px-3 py-1.5 rounded-lg text-gray-300 hover:text-white hover:bg-white/[0.04] transition" data-i18n="nav_hud">Pedal HUD</a>
+        <a href="launcher.html" class="px-3 py-1.5 rounded-lg text-gray-300 hover:text-white hover:bg-white/[0.04] transition" data-i18n="nav_launcher">Launcher & Config</a>
+        <a href="coach-pep.html" class="px-3 py-1.5 rounded-lg text-gray-300 hover:text-white hover:bg-white/[0.04] transition" data-i18n="nav_pep">Pep Spotter</a>
+        <a href="index.html#download" class="px-3 py-1.5 rounded-lg text-gray-300 hover:text-white hover:bg-white/[0.04] transition" data-i18n="nav_download">Downloads</a>
       </nav>
 
       <div class="flex items-center gap-2.5">
+        <div class="flex items-center bg-night-8 p-0.5 rounded-lg border border-borderDark text-[11px] font-telemetry font-bold">
+          <button id="lang-en" onclick="setLang('en', true)" class="px-2 py-0.5 rounded transition bg-brand/20 text-brand">EN</button>
+          <button id="lang-es" onclick="setLang('es', true)" class="px-2 py-0.5 rounded transition text-gray-400 hover:text-white">ES</button>
+        </div>
         <a href="https://github.com/idoracing/idoracing" target="_blank" rel="noopener noreferrer" 
            class="flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-night-8 hover:bg-[#1A2030] text-gray-200 border border-borderDark text-xs font-semibold transition">
           <svg class="w-4 h-4 text-gray-300" fill="currentColor" viewBox="0 0 24 24"><path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
@@ -99,27 +103,27 @@
     <!-- Title & Context -->
     <div class="space-y-3">
       <div class="inline-flex items-center gap-2 px-2.5 py-1 rounded-full bg-brand/10 border border-brand/20 text-brand text-xs font-telemetry">
-        <span>METODOLOGÍA DE INGENIERÍA</span>
+        <span data-i18n="b1">ENGINEERING METHODOLOGY</span>
         <span>·</span>
-        <span>4 FASES DE CURVA</span>
+        <span data-i18n="b2">4 CORNER PHASES</span>
         <span>·</span>
-        <span>CERO DATOS INVENTADOS</span>
+        <span data-i18n="b3">ZERO FABRICATED DATA</span>
       </div>
-      <h1 class="text-3xl sm:text-4xl font-black font-brand italic text-white tracking-wide">
-        ¿Cómo te ayuda IdoRacing a mejorar en pista?
+      <h1 class="text-3xl sm:text-4xl font-black font-brand italic text-white tracking-wide" data-i18n="hero_title">
+        How does IdoRacing help you improve on track?
       </h1>
-      <p class="text-base text-gray-400 leading-relaxed font-sans">
-        Mirar una gráfica de telemetría tradicional con 30 canales cruzados confunde y no te dice qué hacer en el volante. IdoRacing desglosa cada curva en métricas físicas directas y comprensibles.
+      <p class="text-base text-gray-400 leading-relaxed font-sans" data-i18n="hero_desc">
+        Staring at a traditional telemetry graph with 30 overlapping channels is overwhelming and doesn't tell you what to change behind the wheel. IdoRacing decomposes every corner into direct, actionable physical metrics.
       </p>
     </div>
 
     <!-- The 4 Phases Breakdown Grid -->
     <section class="space-y-6">
       <div class="flex items-center gap-2.5">
-        <span class="text-brand font-telemetry text-sm font-bold">// DINÁMICA VEHICULAR</span>
+        <span class="text-brand font-telemetry text-sm font-bold" data-i18n="s1_tag">// VEHICLE DYNAMICS</span>
         <span class="text-gray-600">·</span>
-        <h2 class="text-xl sm:text-2xl font-bold font-brand italic text-white">
-          El Desglose de Curva en 4 Fases Clave
+        <h2 class="text-xl sm:text-2xl font-bold font-brand italic text-white" data-i18n="s1_title">
+          The 4-Phase Corner Breakdown
         </h2>
       </div>
 
@@ -130,12 +134,12 @@
           <div class="flex items-center justify-between">
             <div class="flex items-center gap-2">
               <span class="w-6 h-6 rounded-md bg-loss/10 border border-loss/20 flex items-center justify-center text-loss font-telemetry text-xs font-bold">1</span>
-              <h3 class="text-base font-bold text-white">Fase 1: Punto de Frenada (Braking Threshold)</h3>
+              <h3 class="text-base font-bold text-white" data-i18n="p1_title">Phase 1: Braking Point (Braking Threshold)</h3>
             </div>
-            <span class="text-xs text-gray-400 font-telemetry">Metros antes de curva</span>
+            <span class="text-xs text-gray-400 font-telemetry" data-i18n="p1_badge">Meters before corner</span>
           </div>
-          <p class="text-xs sm:text-sm text-gray-400 leading-relaxed">
-            Mide el instante exacto en que alcanzas el 100% de presión de freno. Si frenas 10 metros antes que tu vuelta de referencia en la recta de Monza o Spa, pierdes <strong>0.15s instantáneamente</strong> antes de haber empezado a girar. IdoRacing te da la distancia métrica exacta de frenada.
+          <p class="text-xs sm:text-sm text-gray-400 leading-relaxed" data-i18n="p1_desc">
+            Measures the exact point where you hit peak brake pressure. If you brake 10 meters earlier than your reference lap down the Monza or Spa straight, you lose 0.15s immediately before even turning the wheel. IdoRacing gives you the exact braking distance delta in meters.
           </p>
         </div>
 
@@ -144,12 +148,12 @@
           <div class="flex items-center justify-between">
             <div class="flex items-center gap-2">
               <span class="w-6 h-6 rounded-md bg-brand/10 border border-brand/20 flex items-center justify-center text-brand font-telemetry text-xs font-bold">2</span>
-              <h3 class="text-base font-bold text-white">Fase 2: Trail Braking y Rotación (Trail & Turn-in)</h3>
+              <h3 class="text-base font-bold text-white" data-i18n="p2_title">Phase 2: Trail Braking & Rotation (Trail & Turn-in)</h3>
             </div>
-            <span class="text-xs text-brand font-telemetry font-bold">La clave del simracing</span>
+            <span class="text-xs text-brand font-telemetry font-bold" data-i18n="p2_badge">Core simracing technique</span>
           </div>
-          <p class="text-xs sm:text-sm text-gray-400 leading-relaxed">
-            La transición donde se suelta el freno progresivamente mientras se mete volante. Mantener un 10-20% de freno al entrar comprime la amortiguación delantera, carga peso sobre los neumáticos directrices y hace que el coche pivote hacia el vértice sin subvirar.
+          <p class="text-xs sm:text-sm text-gray-400 leading-relaxed" data-i18n="p2_desc">
+            The transition where you bleed off brake pressure progressively while adding steering lock. Keeping 10-20% brake pressure on entry compresses the front dampers, loads the front tyres, and helps the car pivot toward the apex without understeering.
           </p>
         </div>
 
@@ -158,12 +162,12 @@
           <div class="flex items-center justify-between">
             <div class="flex items-center gap-2">
               <span class="w-6 h-6 rounded-md bg-comp/10 border border-comp/20 flex items-center justify-center text-comp font-telemetry text-xs font-bold">3</span>
-              <h3 class="text-base font-bold text-white">Fase 3: Vértice y Velocidad Mínima (Apex Minimum Speed)</h3>
+              <h3 class="text-base font-bold text-white" data-i18n="p3_title">Phase 3: Apex & Minimum Speed (Apex Minimum Speed)</h3>
             </div>
-            <span class="text-xs text-gray-400 font-telemetry">Velocidad en km/h</span>
+            <span class="text-xs text-gray-400 font-telemetry" data-i18n="p3_badge">Speed in km/h</span>
           </div>
-          <p class="text-xs sm:text-sm text-gray-400 leading-relaxed">
-            El punto más lento de la curva. Si tu velocidad mínima es 6 km/h inferior a tu vuelta rápida de referencia, has sobre-frenado. Pero si es 10 km/h superior y te has ido largo saliendo fuera de la línea óptima, tu salida a recta quedará arruinada.
+          <p class="text-xs sm:text-sm text-gray-400 leading-relaxed" data-i18n="p3_desc">
+            The slowest point of the corner. If your minimum speed is 6 km/h slower than your reference lap, you over-slowed the car. Conversely, if it's 10 km/h faster because you overshot the apex and ran wide, your exit onto the next straight will be compromised.
           </p>
         </div>
 
@@ -172,12 +176,12 @@
           <div class="flex items-center justify-between">
             <div class="flex items-center gap-2">
               <span class="w-6 h-6 rounded-md bg-gain/10 border border-gain/20 flex items-center justify-center text-gain font-telemetry text-xs font-bold">4</span>
-              <h3 class="text-base font-bold text-white">Fase 4: Tracción y Salida (Exit Acceleration)</h3>
+              <h3 class="text-base font-bold text-white" data-i18n="p4_title">Phase 4: Traction & Exit (Exit Acceleration)</h3>
             </div>
-            <span class="text-xs text-gray-400 font-telemetry">Momento de aceleración</span>
+            <span class="text-xs text-gray-400 font-telemetry" data-i18n="p4_badge">Throttle pick-up point</span>
           </div>
-          <p class="text-xs sm:text-sm text-gray-400 leading-relaxed">
-            El momento de aplicar gas y deshacer volante. Pisar el acelerador de golpe con el volante todavía girado activa el corte de Control de Tracción (TC), provocando tirones y pérdida de aceleración en la recta subsiguiente.
+          <p class="text-xs sm:text-sm text-gray-400 leading-relaxed" data-i18n="p4_desc">
+            Committing to full throttle while unwinding steering lock. Stomping the throttle while still carrying heavy steering angle triggers Traction Control (TC) cuts, bogging the engine down and costing speed all the way down the following straight.
           </p>
         </div>
 
@@ -187,44 +191,44 @@
     <!-- Engineering Principles: Tyres and Setup -->
     <section class="p-6 rounded-2xl bg-night-6 border border-borderDark space-y-4">
       <div class="flex items-center gap-2.5">
-        <span class="text-brand font-telemetry text-sm font-bold">// REGLAJES Y NEUMÁTICOS</span>
+        <span class="text-brand font-telemetry text-sm font-bold" data-i18n="s2_tag">// SETUPS & TYRES</span>
         <span class="text-gray-600">·</span>
-        <h2 class="text-lg font-bold text-white font-brand italic">
-          La Ventana Óptima de Presiones en ACC (26.5 - 27.0 psi)
+        <h2 class="text-lg font-bold text-white font-brand italic" data-i18n="s2_title">
+          The Optimal Tyre Pressure Window in ACC (26.5 - 27.0 psi)
         </h2>
       </div>
 
       <div class="space-y-3 text-xs sm:text-sm text-gray-300 leading-relaxed font-sans">
-        <p>
-          En Assetto Corsa Competizione (y simuladores modernos GT3), las presiones de los neumáticos en caliente definen más del 50% del agarre y la estabilidad de frenada del coche:
+        <p data-i18n="s2_p1">
+          In Assetto Corsa Competizione (and modern GT3 simulators), hot tyre pressures dictate over 50% of mechanical grip and braking stability:
         </p>
         <ul class="list-disc list-inside space-y-1 font-telemetry text-xs text-gray-300 bg-night-8 p-3 rounded-xl border border-white/5">
-          <li><strong>Ventana óptima:</strong> <span class="text-brand font-bold">26.5 a 27.0 psi</span> con los neumáticos estabilizados tras 3 vueltas completas.</li>
-          <li><strong>Presión baja (&lt; 26.2 psi):</strong> El neumático flexa en exceso, el coche se siente impreciso y la temperatura sube rápidamente en los hombros.</li>
-          <li><strong>Presión excesiva (&gt; 27.1 psi):</strong> Se reduce la huella de contacto del neumático con el asfalto, provocando pérdidas bruscas de tracción y bloqueos de freno más tempranos.</li>
+          <li data-i18n="s2_li1">Optimal window: 26.5 to 27.0 psi once tyres stabilize after 3 full flying laps.</li>
+          <li data-i18n="s2_li2">Low pressure (< 26.2 psi): Excessive carcass flex, sluggish steering response, and rapid shoulder overheating.</li>
+          <li data-i18n="s2_li3">High pressure (> 27.1 psi): Crowned contact patch with reduced asphalt footprint, causing earlier ABS lockups and traction loss.</li>
         </ul>
-        <p>
-          IdoRacing compara las presiones dinámicas a 50Hz durante tu tanda y te indica exactamente cuántos clics de garaje debes subir o bajar en cada rueda para clavar la ventana óptima.
+        <p data-i18n="s2_p2">
+          IdoRacing samples dynamic tyre pressures at 50Hz throughout your stint and calculates the exact garage clicks needed on each corner to hit the optimal window.
         </p>
       </div>
     </section>
 
     <!-- Honest Telemetry: Zero Fake Data -->
     <section class="space-y-3">
-      <h2 class="text-xl font-bold font-brand italic text-white">
-        Honestidad Técnica: Cero Datos Inventados
+      <h2 class="text-xl font-bold font-brand italic text-white" data-i18n="s3_title">
+        Technical Honesty: Zero Fabricated Data
       </h2>
-      <p class="text-xs sm:text-sm text-gray-400 leading-relaxed">
-        A diferencia de otras herramientas que muestran valores genéricos inventados cuando un simulador no los emite, IdoRacing aplica una política estricta de honestidad técnica:
+      <p class="text-xs sm:text-sm text-gray-400 leading-relaxed" data-i18n="s3_desc">
+        Unlike tools that display generic placeholder numbers when a simulator doesn't expose certain channels, IdoRacing enforces a strict technical honesty policy:
       </p>
       <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs font-telemetry">
         <div class="p-3.5 rounded-xl bg-night-6 border border-borderDark space-y-1">
           <span class="text-white font-bold">ACC (Kunos)</span>
-          <p class="text-gray-400">Lee directamente los archivos completos de reglajes mecánicos en disco (<code class="text-gray-300">.json</code>) y muestra el 100% de suspensiones, aerodinámica y geometrías reales.</p>
+          <p class="text-gray-400" data-i18n="s3_acc">Reads full mechanical garage setup files (.json) directly from disk, displaying 100% of real suspension, aero, and alignment values.</p>
         </div>
         <div class="p-3.5 rounded-xl bg-night-6 border border-borderDark space-y-1">
           <span class="text-white font-bold">AC EVO & AC Rally</span>
-          <p class="text-gray-400">La memoria compartida no expone muelles ni barras estáticas. Si el usuario no guarda setup en el simulador, se muestra con transparencia como <strong class="text-brand">N/D</strong> mientras la telemetría a 50Hz de pista permanece activa.</p>
+          <p class="text-gray-400" data-i18n="s3_evo">Shared memory does not expose static spring rates or anti-roll bars. If no setup file is saved in-game, values are transparently reported as N/A while 50Hz track telemetry remains active.</p>
         </div>
       </div>
     </section>
@@ -232,10 +236,10 @@
     <!-- Bottom Navigation CTA -->
     <div class="pt-8 border-t border-borderDark/40 flex flex-col sm:flex-row items-center justify-between gap-4">
       <a href="index.html" class="text-xs text-brand hover:text-brand-light font-semibold flex items-center gap-1.5 transition">
-        <span>&larr; Volver a la portada de IdoRacing</span>
+        <span data-i18n="cta_prev">&larr; Back to IdoRacing Home</span>
       </a>
       <a href="hud.html" class="px-4 py-2 rounded-xl bg-night-8 hover:bg-night-6 border border-borderDark text-xs font-bold text-white transition flex items-center gap-2">
-        <span>Guía del HUD de Pedales & Trail Braking &rarr;</span>
+        <span data-i18n="cta_next">Pedal HUD & Trail Braking Guide &rarr;</span>
       </a>
     </div>
 
@@ -247,7 +251,7 @@
       <div class="flex items-center gap-2">
         <span class="font-brand text-sm italic text-white font-bold">IDORACING</span>
         <span>·</span>
-        <span>Código Abierto bajo Licencia MIT</span>
+        <span data-i18n="footer_license">Open Source under MIT License</span>
       </div>
       <div class="flex items-center gap-4">
         <a href="https://github.com/idoracing/idoracing" class="hover:text-brand transition">GitHub</a>
@@ -256,5 +260,129 @@
     </div>
   </footer>
 
+  <script>
+    const i18nTexts = {
+      en: {
+        header_slogan: "Telemetry & Trackside Engineering · SimRacing",
+        nav_home: "Home",
+        nav_improve: "How to Improve",
+        nav_hud: "Pedal HUD",
+        nav_launcher: "Launcher & Config",
+        nav_pep: "Pep Spotter",
+        nav_download: "Downloads",
+        b1: "ENGINEERING METHODOLOGY",
+        b2: "4 CORNER PHASES",
+        b3: "ZERO FABRICATED DATA",
+        hero_title: "How does IdoRacing help you improve on track?",
+        hero_desc: "Staring at a traditional telemetry graph with 30 overlapping channels is overwhelming and doesn't tell you what to change behind the wheel. IdoRacing decomposes every corner into direct, actionable physical metrics.",
+        s1_tag: "// VEHICLE DYNAMICS",
+        s1_title: "The 4-Phase Corner Breakdown",
+        p1_title: "Phase 1: Braking Point (Braking Threshold)",
+        p1_badge: "Meters before corner",
+        p1_desc: "Measures the exact point where you hit peak brake pressure. If you brake 10 meters earlier than your reference lap down the Monza or Spa straight, you lose 0.15s immediately before even turning the wheel. IdoRacing gives you the exact braking distance delta in meters.",
+        p2_title: "Phase 2: Trail Braking & Rotation (Trail & Turn-in)",
+        p2_badge: "Core simracing technique",
+        p2_desc: "The transition where you bleed off brake pressure progressively while adding steering lock. Keeping 10-20% brake pressure on entry compresses the front dampers, loads the front tyres, and helps the car pivot toward the apex without understeering.",
+        p3_title: "Phase 3: Apex & Minimum Speed (Apex Minimum Speed)",
+        p3_badge: "Speed in km/h",
+        p3_desc: "The slowest point of the corner. If your minimum speed is 6 km/h slower than your reference lap, you over-slowed the car. Conversely, if it's 10 km/h faster because you overshot the apex and ran wide, your exit onto the next straight will be compromised.",
+        p4_title: "Phase 4: Traction & Exit (Exit Acceleration)",
+        p4_badge: "Throttle pick-up point",
+        p4_desc: "Committing to full throttle while unwinding steering lock. Stomping the throttle while still carrying heavy steering angle triggers Traction Control (TC) cuts, bogging the engine down and costing speed all the way down the following straight.",
+        s2_tag: "// SETUPS & TYRES",
+        s2_title: "The Optimal Tyre Pressure Window in ACC (26.5 - 27.0 psi)",
+        s2_p1: "In Assetto Corsa Competizione (and modern GT3 simulators), hot tyre pressures dictate over 50% of mechanical grip and braking stability:",
+        s2_li1: "Optimal window: 26.5 to 27.0 psi once tyres stabilize after 3 full flying laps.",
+        s2_li2: "Low pressure (< 26.2 psi): Excessive carcass flex, sluggish steering response, and rapid shoulder overheating.",
+        s2_li3: "High pressure (> 27.1 psi): Crowned contact patch with reduced asphalt footprint, causing earlier ABS lockups and traction loss.",
+        s2_p2: "IdoRacing samples dynamic tyre pressures at 50Hz throughout your stint and calculates the exact garage clicks needed on each corner to hit the optimal window.",
+        s3_title: "Technical Honesty: Zero Fabricated Data",
+        s3_desc: "Unlike tools that display generic placeholder numbers when a simulator doesn't expose certain channels, IdoRacing enforces a strict technical honesty policy:",
+        s3_acc: "Reads full mechanical garage setup files (.json) directly from disk, displaying 100% of real suspension, aero, and alignment values.",
+        s3_evo: "Shared memory does not expose static spring rates or anti-roll bars. If no setup file is saved in-game, values are transparently reported as N/A while 50Hz track telemetry remains active.",
+        cta_prev: "← Back to IdoRacing Home",
+        cta_next: "Pedal HUD & Trail Braking Guide →",
+        footer_license: "Open Source under MIT License"
+      },
+      es: {
+        header_slogan: "Telemetría y Asistencia Técnica · SimRacing",
+        nav_home: "Inicio",
+        nav_improve: "¿Cómo ayuda a mejorar?",
+        nav_hud: "HUD Pedales",
+        nav_launcher: "Launcher & Config",
+        nav_pep: "Pep Spotter",
+        nav_download: "Descargas",
+        b1: "METODOLOGÍA DE INGENIERÍA",
+        b2: "4 FASES DE CURVA",
+        b3: "CERO DATOS INVENTADOS",
+        hero_title: "¿Cómo te ayuda IdoRacing a mejorar en pista?",
+        hero_desc: "Mirar una gráfica de telemetría tradicional con 30 canales cruzados confunde y no te dice qué hacer en el volante. IdoRacing desglosa cada curva en métricas físicas directas y comprensibles.",
+        s1_tag: "// DINÁMICA VEHICULAR",
+        s1_title: "El Desglose de Curva en 4 Fases Clave",
+        p1_title: "Fase 1: Punto de Frenada (Braking Threshold)",
+        p1_badge: "Metros antes de curva",
+        p1_desc: "Mide el instante exacto en que alcanzas el 100% de presión de freno. Si frenas 10 metros antes que tu vuelta de referencia en la recta de Monza o Spa, pierdes 0.15s instantáneamente antes de haber empezado a girar. IdoRacing te da la distancia métrica exacta de frenada.",
+        p2_title: "Fase 2: Trail Braking y Rotación (Trail & Turn-in)",
+        p2_badge: "La clave del simracing",
+        p2_desc: "La transición donde se suelta el freno progresivamente mientras se mete volante. Mantener un 10-20% de freno al entrar comprime la amortiguación delantera, carga peso sobre los neumáticos directrices y hace que el coche pivote hacia el vértice sin subvirar.",
+        p3_title: "Fase 3: Vértice y Velocidad Mínima (Apex Minimum Speed)",
+        p3_badge: "Velocidad en km/h",
+        p3_desc: "El punto más lento de la curva. Si tu velocidad mínima es 6 km/h inferior a tu vuelta rápida de referencia, has sobre-frenado. Pero si es 10 km/h superior y te has ido largo saliendo fuera de la línea óptima, tu salida a recta quedará arruinada.",
+        p4_title: "Fase 4: Tracción y Salida (Exit Acceleration)",
+        p4_badge: "Momento de aceleración",
+        p4_desc: "El momento de aplicar gas y deshacer volante. Pisar el acelerador de golpe con el volante todavía girado activa el corte de Control de Tracción (TC), provocando tirones y pérdida de aceleración en la recta subsiguiente.",
+        s2_tag: "// REGLAJES Y NEUMÁTICOS",
+        s2_title: "La Ventana Óptima de Presiones en ACC (26.5 - 27.0 psi)",
+        s2_p1: "En Assetto Corsa Competizione (y simuladores modernos GT3), las presiones de los neumáticos en caliente definen más del 50% del agarre y la estabilidad de frenada del coche:",
+        s2_li1: "Ventana óptima: 26.5 a 27.0 psi con los neumáticos estabilizados tras 3 vueltas completas.",
+        s2_li2: "Presión baja (< 26.2 psi): El neumático flexa en exceso, el coche se siente impreciso y la temperatura sube rápidamente en los hombros.",
+        s2_li3: "Presión excesiva (> 27.1 psi): Se reduce la huella de contacto del neumático con el asfalto, provocando pérdidas bruscas de tracción y bloqueos de freno más tempranos.",
+        s2_p2: "IdoRacing compara las presiones dinámicas a 50Hz durante tu tanda y te indica exactamente cuántos clics de garaje debes subir o bajar en cada rueda para clavar la ventana óptima.",
+        s3_title: "Honestidad Técnica: Cero Datos Inventados",
+        s3_desc: "A diferencia de otras herramientas que muestran valores genéricos inventados cuando un simulador no los emite, IdoRacing aplica una política estricta de honestidad técnica:",
+        s3_acc: "Lee directamente los archivos completos de reglajes mecánicos en disco (.json) y muestra el 100% de suspensiones, aerodinámica y geometrías reales.",
+        s3_evo: "La memoria compartida no expone muelles ni barras estáticas. Si el usuario no guarda setup en el simulador, se muestra con transparencia como N/D mientras la telemetría a 50Hz de pista permanece activa.",
+        cta_prev: "← Volver a la portada de IdoRacing",
+        cta_next: "Guía del HUD de Pedales & Trail Braking →",
+        footer_license: "Código Abierto bajo Licencia MIT"
+      }
+    };
+
+    function detectInitialLang() {
+      try {
+        const saved = localStorage.getItem('idoracing_lang');
+        if (saved === 'en' || saved === 'es') return saved;
+      } catch (e) {}
+      const navLang = (navigator.language || navigator.userLanguage || 'en').toLowerCase();
+      return navLang.startsWith('es') ? 'es' : 'en';
+    }
+
+    function setLang(lang, savePreference = false) {
+      if (savePreference) {
+        try { localStorage.setItem('idoracing_lang', lang); } catch (e) {}
+      }
+      const dict = i18nTexts[lang];
+      if (!dict) return;
+
+      document.querySelectorAll('[data-i18n]').forEach(el => {
+        const key = el.getAttribute('data-i18n');
+        if (dict[key]) el.innerText = dict[key];
+      });
+
+      const esBtn = document.getElementById('lang-es');
+      const enBtn = document.getElementById('lang-en');
+      if (lang === 'es') {
+        esBtn.className = 'px-2 py-0.5 rounded transition bg-brand/20 text-brand';
+        enBtn.className = 'px-2 py-0.5 rounded transition text-gray-400 hover:text-white';
+        document.documentElement.lang = 'es';
+      } else {
+        enBtn.className = 'px-2 py-0.5 rounded transition bg-brand/20 text-brand';
+        esBtn.className = 'px-2 py-0.5 rounded transition text-gray-400 hover:text-white';
+        document.documentElement.lang = 'en';
+      }
+    }
+
+    setLang(detectInitialLang());
+  </script>
 </body>
 </html>
