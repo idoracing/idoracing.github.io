@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /eval/
+
+Sitemap: https://idoracing.github.io/sitemap.xml

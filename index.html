@@ -3,11 +3,11 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>IdoRacing Analytics · Telemetría y Asistencia Técnica para SimRacing</title>
+  <title>IdoRacing Analytics · 50Hz SimRacing Telemetry, Pedal HUD & Trackside Engineering</title>
   
   <!-- SEO Meta Tags -->
-  <meta name="description" content="Herramienta libre y ligera de telemetría a 50Hz para SimRacing (ACC, LMU, AC EVO). Grabador nativo en Go con 0% de carga en carrera, osciloscopio HUD de trail braking, luces Moza en Linux y análisis de curvas en garaje.">
-  <meta name="keywords" content="simracing, telemetria, assetto corsa competizione, acc coach, le mans ultimate, lmu telemetry, assetto corsa evo, trail braking hud, moza shift lights linux, idoracing">
+  <meta name="description" content="Free, lightweight 50Hz open-source SimRacing telemetry & trackside engineering suite (ACC, LMU, AC EVO). Pure Go native recorder with 0% gaming CPU overhead, live trail braking HUD oscilloscope, Linux Moza shift lights, and 4-phase corner analysis.">
+  <meta name="keywords" content="simracing telemetry, assetto corsa competizione telemetry, acc coach, le mans ultimate telemetry, lmu telemetry, assetto corsa evo, trail braking hud, moza shift lights linux, idoracing">
   <meta name="author" content="Miquel Barba">
   <link rel="canonical" href="https://idoracing.github.io/">
   
@@ -17,15 +17,15 @@
   <!-- OpenGraph / Facebook / Discord -->
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://idoracing.github.io/">
-  <meta property="og:title" content="IdoRacing Analytics · Telemetría y Análisis para SimRacing">
-  <meta property="og:description" content="Grabación a 50Hz sin consumo de CPU en pista, HUD flotante de pedales para entrenar trail braking, luces Moza en Linux y análisis objetivo por curvas.">
+  <meta property="og:title" content="IdoRacing Analytics · 50Hz Telemetry & Trackside Engineering for SimRacing">
+  <meta property="og:description" content="50Hz zero-overhead native Go telemetry recording, floating pedal HUD to master trail braking, native Linux Moza shift lights, and objective corner-phase analysis.">
   <meta property="og:image" content="https://idoracing.github.io/screenshots/telemetry-overview.png">
   
   <!-- Twitter Cards -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:url" content="https://idoracing.github.io/">
-  <meta name="twitter:title" content="IdoRacing Analytics · Telemetría y Análisis para SimRacing">
-  <meta name="twitter:description" content="Grabación a 50Hz sin consumo de CPU en pista, HUD flotante de pedales para entrenar trail braking, luces Moza en Linux y análisis objetivo por curvas.">
+  <meta name="twitter:title" content="IdoRacing Analytics · 50Hz Telemetry & Trackside Engineering for SimRacing">
+  <meta name="twitter:description" content="50Hz zero-overhead native Go telemetry recording, floating pedal HUD to master trail braking, native Linux Moza shift lights, and objective corner-phase analysis.">
   <meta name="twitter:image" content="https://idoracing.github.io/screenshots/telemetry-overview.png">
 
   <!-- Schema.org Structured Data -->
@@ -36,9 +36,14 @@
     "name": "IdoRacing Analytics",
     "operatingSystem": "Linux, Windows",
     "applicationCategory": "GameApplication",
-    "description": "Herramienta ligera y de código abierto de telemetría a 50Hz, HUD de trail braking y análisis de curvas para simuladores de carreras.",
+    "description": "Lightweight open-source 50Hz telemetry recorder, trail braking pedal HUD, native Linux Moza shift lights, and corner-phase analysis suite for racing simulators.",
     "license": "https://opensource.org/licenses/MIT",
     "url": "https://idoracing.github.io/",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
+    },
     "author": {
       "@type": "Person",
       "name": "Miquel Barba"
@@ -141,20 +146,18 @@
               ANALYTICS
             </span>
           </div>
-          <span class="text-[9px] text-gray-400 font-telemetry -mt-0.5 hidden sm:inline" data-i18n="header_slogan">
-            Telemetría y Asistencia Técnica · SimRacing
-          </span>
+          <span class="text-[9px] text-gray-400 font-telemetry -mt-0.5 hidden sm:inline" data-i18n="header_slogan">Telemetry & Trackside Engineering · SimRacing</span>
         </div>
       </a>
 
       <!-- Navigation Links -->
       <nav class="hidden md:flex items-center gap-1 bg-night-8 p-1 rounded-xl border border-white/5 text-xs font-semibold">
-        <a href="#features" class="px-3 py-1.5 rounded-lg text-gray-300 hover:text-white hover:bg-white/[0.04] transition" data-i18n="nav_features">Características</a>
-        <a href="#improve" class="px-3 py-1.5 rounded-lg text-gray-300 hover:text-white hover:bg-white/[0.04] transition" data-i18n="nav_improve">¿Cómo mejora?</a>
-        <a href="#hud" class="px-3 py-1.5 rounded-lg text-gray-300 hover:text-white hover:bg-white/[0.04] transition" data-i18n="nav_hud">HUD Pedales</a>
+        <a href="#features" class="px-3 py-1.5 rounded-lg text-gray-300 hover:text-white hover:bg-white/[0.04] transition" data-i18n="nav_features">Features</a>
+        <a href="#improve" class="px-3 py-1.5 rounded-lg text-gray-300 hover:text-white hover:bg-white/[0.04] transition" data-i18n="nav_improve">How to Improve</a>
+        <a href="#hud" class="px-3 py-1.5 rounded-lg text-gray-300 hover:text-white hover:bg-white/[0.04] transition" data-i18n="nav_hud">Pedal HUD</a>
         <a href="#launcher" class="px-3 py-1.5 rounded-lg text-gray-300 hover:text-white hover:bg-white/[0.04] transition" data-i18n="nav_launcher">Launcher & Pep</a>
-        <a href="#sims" class="px-3 py-1.5 rounded-lg text-gray-300 hover:text-white hover:bg-white/[0.04] transition" data-i18n="nav_sims">Simuladores</a>
-        <a href="#download" class="px-3 py-1.5 rounded-lg text-gray-300 hover:text-white hover:bg-white/[0.04] transition" data-i18n="nav_download">Descargas</a>
+        <a href="#sims" class="px-3 py-1.5 rounded-lg text-gray-300 hover:text-white hover:bg-white/[0.04] transition" data-i18n="nav_sims">Simulators</a>
+        <a href="#download" class="px-3 py-1.5 rounded-lg text-gray-300 hover:text-white hover:bg-white/[0.04] transition" data-i18n="nav_download">Downloads</a>
       </nav>
 
       <!-- Right Controls: Language Selector & GitHub Link -->
@@ -184,35 +187,33 @@
       <!-- Humble Badge -->
       <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-night-8 border border-white/10 text-xs font-telemetry text-gray-300">
         <span class="w-2 h-2 rounded-full bg-gain animate-pulse"></span>
-        <span data-i18n="hero_badge">Software Libre · Ligero en Pista · Sin Suscripciones</span>
+        <span data-i18n="hero_badge">Open Source · Lightweight on Track · No Subscriptions</span>
       </div>
 
       <!-- Main Headline -->
       <h1 class="text-3xl sm:text-5xl font-black tracking-tight text-white font-brand italic uppercase leading-tight">
-        <span data-i18n="hero_title_1">Telemetría objetiva,</span><br>
-        <span class="text-brand not-italic font-normal" data-i18n="hero_title_2">análisis por curvas y asistencia en pista</span>
+        <span data-i18n="hero_title_1">Objective telemetry,</span><br>
+        <span class="text-brand not-italic font-normal" data-i18n="hero_title_2">corner phase breakdown and trackside assistance</span>
       </h1>
 
       <!-- Subtitle -->
-      <p class="text-base sm:text-lg text-gray-400 max-w-2xl mx-auto font-sans leading-relaxed" data-i18n="hero_desc">
-        Graba telemetría a 50Hz sin penalizar los FPS de tu simulador. Compara dónde pierdes tiempo en cada fase de la curva (frenada, vértice o aceleración), entrena el trail braking con un HUD ligero y recibe avisos de referencia por radio.
-      </p>
+      <p class="text-base sm:text-lg text-gray-400 max-w-2xl mx-auto font-sans leading-relaxed" data-i18n="hero_desc">Record 50Hz telemetry without hurting your simulator FPS. Analyze where you lose time in each corner phase (braking, apex, exit), practice progressive trail braking with a live HUD, and receive pit-wall audio cues.</p>
 
       <!-- CTA Buttons -->
       <div class="flex flex-wrap items-center justify-center gap-3 pt-2">
         <a href="#download" class="px-5 py-2.5 rounded-xl bg-brand hover:bg-brand-light text-night-1 font-bold text-sm transition shadow-lg shadow-brand/10 flex items-center gap-2">
           <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"/></svg>
-          <span data-i18n="hero_btn_download">Descargar v0.4.0 Gratis</span>
+          <span data-i18n="hero_btn_download">Download v0.4.0 Free</span>
         </a>
         <a href="#quickstart" class="px-5 py-2.5 rounded-xl bg-night-8 hover:bg-[#161D2B] text-gray-200 border border-borderDark font-semibold text-sm transition flex items-center gap-2">
           <svg class="w-4 h-4 text-brand" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
-          <span data-i18n="hero_btn_quickstart">Guía Rápida de Uso</span>
+          <span data-i18n="hero_btn_quickstart">Quick Start Guide</span>
         </a>
       </div>
 
       <!-- Simulator Pill Badges -->
       <div class="pt-4 flex flex-wrap items-center justify-center gap-2 text-[11px] font-telemetry text-gray-400">
-        <span class="text-gray-500" data-i18n="hero_supported_label">Compatible con:</span>
+        <span class="text-gray-500" data-i18n="hero_supported_label">Compatible with:</span>
         <span class="px-2 py-0.5 rounded bg-night-8 border border-white/5 text-gray-300">ACC</span>
         <span class="px-2 py-0.5 rounded bg-night-8 border border-white/5 text-gray-300">Le Mans Ultimate</span>
         <span class="px-2 py-0.5 rounded bg-night-8 border border-white/5 text-gray-300">Assetto Corsa EVO</span>
@@ -232,19 +233,19 @@
       <div class="flex items-center gap-1.5 pb-3 px-1 border-b border-white/5 overflow-x-auto text-xs font-semibold" style="scrollbar-width: none;">
         <button onclick="switchTab('telemetry')" id="tab-btn-telemetry" class="px-3 py-1.5 rounded-lg transition bg-[#1E2738] text-white border border-white/10 flex items-center gap-1.5 shrink-0">
           <svg class="w-3.5 h-3.5 text-brand" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"/></svg>
-          <span data-i18n="tab_telemetry">Telemetría y Delta</span>
+          <span data-i18n="tab_telemetry">Telemetry & Delta</span>
         </button>
         <button onclick="switchTab('hud')" id="tab-btn-hud" class="px-3 py-1.5 rounded-lg transition text-gray-400 hover:text-white hover:bg-white/[0.04] flex items-center gap-1.5 shrink-0">
           <svg class="w-3.5 h-3.5 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
-          <span data-i18n="tab_hud">HUD Pedales (X11)</span>
+          <span data-i18n="tab_hud">Pedal HUD (X11)</span>
         </button>
         <button onclick="switchTab('corner')" id="tab-btn-corner" class="px-3 py-1.5 rounded-lg transition text-gray-400 hover:text-white hover:bg-white/[0.04] flex items-center gap-1.5 shrink-0">
           <svg class="w-3.5 h-3.5 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"/></svg>
-          <span data-i18n="tab_corner">Análisis por Curvas</span>
+          <span data-i18n="tab_corner">Corner Analysis</span>
         </button>
         <button onclick="switchTab('sessions')" id="tab-btn-sessions" class="px-3 py-1.5 rounded-lg transition text-gray-400 hover:text-white hover:bg-white/[0.04] flex items-center gap-1.5 shrink-0">
           <svg class="w-3.5 h-3.5 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10"/></svg>
-          <span data-i18n="tab_sessions">Espacio de Sesiones</span>
+          <span data-i18n="tab_sessions">Sessions Workspace</span>
         </button>
       </div>
 
@@ -254,7 +255,7 @@
              class="w-full h-auto object-contain max-h-[640px] rounded-lg transition-opacity duration-200">
       </div>
       <p id="screenshot-caption" class="text-xs text-gray-400 font-telemetry text-center pt-2">
-        Vista completa de canales: velocidad, delta frente a la vuelta de referencia, trazas de acelerador/freno y ángulo de volante.
+        Full channel telemetry: speed, delta against reference lap, throttle/brake pedal traces and steering angle.
       </p>
 
     </div>
@@ -266,15 +267,9 @@
       
       <!-- Section Header -->
       <div class="space-y-2">
-        <div class="text-xs font-bold text-brand font-telemetry uppercase tracking-wider" data-i18n="features_tag">
-          ARQUITECTURA Y FUNCIONAMIENTO REAL
-        </div>
-        <h2 class="text-2xl sm:text-3xl font-black font-brand italic text-white" data-i18n="features_title">
-          Qué hace IdoRacing y cómo funciona exactamente
-        </h2>
-        <p class="text-sm text-gray-400 max-w-2xl" data-i18n="features_subtitle">
-          Diseñado para simracers que quieren datos claros sin perder tiempo configurando proyectos complejos ni sobrecargar el ordenador mientras conducen.
-        </p>
+        <div class="text-xs font-bold text-brand font-telemetry uppercase tracking-wider" data-i18n="features_tag">REAL ARCHITECTURE & ENGINEERING</div>
+        <h2 class="text-2xl sm:text-3xl font-black font-brand italic text-white" data-i18n="features_title">What IdoRacing does and how it actually works</h2>
+        <p class="text-sm text-gray-400 max-w-2xl" data-i18n="features_subtitle">Built for simracers who want clear telemetry facts without wasting hours setting up complex software or overloading their PC during a stint.</p>
       </div>
 
       <!-- Feature Grid -->
@@ -285,10 +280,8 @@
           <div class="w-8 h-8 rounded-lg bg-brand/10 border border-brand/30 flex items-center justify-center text-brand">
             <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
           </div>
-          <h3 class="text-base font-bold text-white font-sans" data-i18n="f1_title">0% de carga en carrera (Go nativo)</h3>
-          <p class="text-xs text-gray-400 leading-relaxed font-sans" data-i18n="f1_desc">
-            En pista sólo corre el ejecutable compilado en Go (< 15MB RAM y 0% CPU). Sin Python, sin Node y sin navegadores en segundo plano mientras pilotas. Cero caídas de FPS o micro-stuttering.
-          </p>
+          <h3 class="text-base font-bold text-white font-sans" data-i18n="f1_title">Zero overhead while racing (Pure Go)</h3>
+          <p class="text-xs text-gray-400 leading-relaxed font-sans" data-i18n="f1_desc">On track, only the native compiled Go supervisor runs (< 15MB RAM, ~0% CPU). No Python, no Node, and no browsers running in the background. Zero FPS drops or micro-stuttering.</p>
         </div>
 
         <!-- Feature 2: Pedal HUD -->
@@ -296,10 +289,8 @@
           <div class="w-8 h-8 rounded-lg bg-gain/10 border border-gain/30 flex items-center justify-center text-gain">
             <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 12l3-3 3 3 4-4M8 21l4-4 4 4M3 4h18M4 4h16v12a1 1 0 01-1 1H5a1 1 0 01-1-1V4z"/></svg>
           </div>
-          <h3 class="text-base font-bold text-white font-sans" data-i18n="f2_title">HUD de Pedales y Trail Braking</h3>
-          <p class="text-xs text-gray-400 leading-relaxed font-sans" data-i18n="f2_desc">
-            Osciloscopio flotante y ligero que dibuja el acelerador y el freno en tiempo real. Te indica si estás soltando el freno de forma progresiva (entre el 60% y el 10%) para meter el morro en el vértice.
-          </p>
+          <h3 class="text-base font-bold text-white font-sans" data-i18n="f2_title">Pedal HUD & Trail Braking</h3>
+          <p class="text-xs text-gray-400 leading-relaxed font-sans" data-i18n="f2_desc">Lightweight floating oscilloscope displaying live throttle and brake traces. Visually confirms progressive brake release (decaying from 60% down to 10%) to rotate the car into the apex.</p>
         </div>
 
         <!-- Feature 3: Moza Linux Serial -->
@@ -307,10 +298,8 @@
           <div class="w-8 h-8 rounded-lg bg-comp/10 border border-comp/30 flex items-center justify-center text-comp">
             <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"/></svg>
           </div>
-          <h3 class="text-base font-bold text-white font-sans" data-i18n="f3_title">Luces de volante Moza en Linux</h3>
-          <p class="text-xs text-gray-400 leading-relaxed font-sans" data-i18n="f3_desc">
-            Comunica por puerto serie nativo (CDC-ACM) directamente con las bases Moza en Linux. Enciende los LEDs progresivos de RPM y destello de cambio sin necesidad de Pit House, SimHub ni Boxflat.
-          </p>
+          <h3 class="text-base font-bold text-white font-sans" data-i18n="f3_title">Native Moza Shift Lights on Linux</h3>
+          <p class="text-xs text-gray-400 leading-relaxed font-sans" data-i18n="f3_desc">Direct CDC-ACM serial communication with Moza wheelbases under Linux Proton. Powers progressive RPM LEDs and shift flashes without requiring Pit House, SimHub or virtual machines.</p>
         </div>
 
         <!-- Feature 4: Corner Phase Breakdown -->
@@ -318,10 +307,8 @@
           <div class="w-8 h-8 rounded-lg bg-accent/10 border border-accent/30 flex items-center justify-center text-accent">
             <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
           </div>
-          <h3 class="text-base font-bold text-white font-sans" data-i18n="f4_title">Desglose de curva en 3 fases</h3>
-          <p class="text-xs text-gray-400 leading-relaxed font-sans" data-i18n="f4_desc">
-            Cada curva se separa objetivamente en frenada/aproximación, paso por vértice y salida. Sabrás al milímetro si la pérdida de tiempo se debe a frenar antes, a subviraje en apoyo o a tardar en dar gas.
-          </p>
+          <h3 class="text-base font-bold text-white font-sans" data-i18n="f4_title">Corner phase separation (3 phases)</h3>
+          <p class="text-xs text-gray-400 leading-relaxed font-sans" data-i18n="f4_desc">Every corner is objectively split into braking/entry, apex, and exit acceleration. Spot immediately if laptime loss comes from early braking, mid-corner understeer, or delayed throttle pick-up.</p>
         </div>
 
         <!-- Feature 5: Pep Audio Spotter -->
@@ -329,10 +316,8 @@
           <div class="w-8 h-8 rounded-lg bg-brand/10 border border-brand/30 flex items-center justify-center text-brand">
             <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 11a7 7 0 01-7 7m0 0a7 7 0 01-7-7m7 7v4m0 0H8m4 0h4m-4-8a3 3 0 100-6 3 3 0 000 6z"/></svg>
           </div>
-          <h3 class="text-base font-bold text-white font-sans" data-i18n="f5_title">Pep: Avisos en pista y debrief</h3>
-          <p class="text-xs text-gray-400 leading-relaxed font-sans" data-i18n="f5_desc">
-            En pista emite clips cortos de radio a 250m de tus curvas más críticas. En el garaje, puede resumir los datos numéricos de tu stint con un modelo local (Ollama) o API remota si quieres feedback hablado.
-          </p>
+          <h3 class="text-base font-bold text-white font-sans" data-i18n="f5_title">Pep: Trackside radio & debriefs</h3>
+          <p class="text-xs text-gray-400 leading-relaxed font-sans" data-i18n="f5_desc">On track, short radio audio cues trigger 250m before your most critical corners. In the garage, debrief with a local LLM (Ollama) or remote API summarizing numerical telemetry metrics.</p>
         </div>
 
         <!-- Feature 6: Local & Private -->
@@ -340,10 +325,8 @@
           <div class="w-8 h-8 rounded-lg bg-gain/10 border border-gain/30 flex items-center justify-center text-gain">
             <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"/></svg>
           </div>
-          <h3 class="text-base font-bold text-white font-sans" data-i18n="f6_title">Tus datos se quedan en tu PC</h3>
-          <p class="text-xs text-gray-400 leading-relaxed font-sans" data-i18n="f6_desc">
-            Base de datos SQLite local en tu disco. Sin cuentas de usuario obligatorias, sin subir tus vueltas a servidores de terceros y 100% operativo sin conexión a internet.
-          </p>
+          <h3 class="text-base font-bold text-white font-sans" data-i18n="f6_title">Your data stays on your machine</h3>
+          <p class="text-xs text-gray-400 leading-relaxed font-sans" data-i18n="f6_desc">Local SQLite database on disk. No mandatory user accounts, no uploading your laps to cloud servers, and 100% functional without an active internet connection.</p>
         </div>
 
       </div>
@@ -357,18 +340,12 @@
       
       <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
         <div class="space-y-2">
-          <div class="text-xs font-bold text-brand font-telemetry uppercase tracking-wider" data-i18n="improve_tag">
-            METODOLOGÍA DE INGENIERÍA
-          </div>
-          <h2 class="text-2xl sm:text-3xl font-black font-brand italic text-white" data-i18n="improve_title">
-            ¿Cómo te ayuda IdoRacing a mejorar en pista?
-          </h2>
-          <p class="text-sm text-gray-400 max-w-2xl font-sans" data-i18n="improve_desc">
-            En lugar de abrumarte con 30 líneas de gráficas indescifrables, IdoRacing desglosa cada curva en 4 fases objetivas y te dice en metros y km/h exactamente dónde estás perdiendo tiempo.
-          </p>
+          <div class="text-xs font-bold text-brand font-telemetry uppercase tracking-wider" data-i18n="improve_tag">MOTORSPORT ENGINEERING METHODOLOGY</div>
+          <h2 class="text-2xl sm:text-3xl font-black font-brand italic text-white" data-i18n="improve_title">How does IdoRacing help you improve lap times?</h2>
+          <p class="text-sm text-gray-400 max-w-2xl font-sans" data-i18n="improve_desc">Instead of overwhelming you with 30 undecipherable graph channels, IdoRacing decomposes every corner into 4 objective phases and reports exact meter and km/h deltas.</p>
         </div>
         <a href="methodology.html" class="px-4 py-2 rounded-xl bg-night-6 hover:bg-[#1E2738] border border-borderDark text-xs font-bold text-brand hover:text-brand-light transition shrink-0 flex items-center gap-1.5 self-start md:self-auto">
-          <span data-i18n="improve_link">Ver metodología completa &rarr;</span>
+          <span data-i18n="improve_link">Explore full methodology →</span>
         </a>
       </div>
 
@@ -377,45 +354,37 @@
         <div class="p-4 rounded-xl bg-night-6 border border-borderDark space-y-2">
           <div class="flex items-center justify-between">
             <span class="w-6 h-6 rounded-md bg-loss/10 border border-loss/20 flex items-center justify-center text-loss font-telemetry text-xs font-bold">1</span>
-            <span class="text-[10px] font-telemetry text-gray-500 uppercase" data-i18n="imp_phase1_badge">Aproximación</span>
+            <span class="text-[10px] font-telemetry text-gray-500 uppercase" data-i18n="imp_phase1_badge">Approach</span>
           </div>
-          <h3 class="text-sm font-bold text-white font-sans" data-i18n="imp_phase1_title">Punto de Frenada</h3>
-          <p class="text-xs text-gray-400 leading-relaxed font-sans" data-i18n="imp_phase1_desc">
-            Mide si frenas antes o después de tu referencia en metros reales. Frenar 8 metros antes en recta cede casi dos décimas antes de girar el volante.
-          </p>
+          <h3 class="text-sm font-bold text-white font-sans" data-i18n="imp_phase1_title">Braking Threshold</h3>
+          <p class="text-xs text-gray-400 leading-relaxed font-sans" data-i18n="imp_phase1_desc">Measures whether you brake early or late compared to your reference in meters. Braking 8 meters early on a straight yields almost two tenths before steering input.</p>
         </div>
 
         <div class="p-4 rounded-xl bg-night-6 border border-borderDark space-y-2">
           <div class="flex items-center justify-between">
             <span class="w-6 h-6 rounded-md bg-brand/10 border border-brand/20 flex items-center justify-center text-brand font-telemetry text-xs font-bold">2</span>
-            <span class="text-[10px] font-telemetry text-brand uppercase font-bold" data-i18n="imp_phase2_badge">Clave Técnica</span>
+            <span class="text-[10px] font-telemetry text-brand uppercase font-bold" data-i18n="imp_phase2_badge">Core Technique</span>
           </div>
           <h3 class="text-sm font-bold text-white font-sans" data-i18n="imp_phase2_title">Trail Braking</h3>
-          <p class="text-xs text-gray-400 leading-relaxed font-sans" data-i18n="imp_phase2_desc">
-            Detecta si liberas el freno suavemente (60% &rarr; 10%) mientras metes volante. Carga el eje delantero para rotar el coche hacia el vértice sin subviraje.
-          </p>
+          <p class="text-xs text-gray-400 leading-relaxed font-sans" data-i18n="imp_phase2_desc">Detects smooth brake decay (60% → 10%) as you add steering lock. Loads the front axle to pivot the car into the apex without understeer.</p>
         </div>
 
         <div class="p-4 rounded-xl bg-night-6 border border-borderDark space-y-2">
           <div class="flex items-center justify-between">
             <span class="w-6 h-6 rounded-md bg-comp/10 border border-comp/20 flex items-center justify-center text-comp font-telemetry text-xs font-bold">3</span>
-            <span class="text-[10px] font-telemetry text-gray-500 uppercase" data-i18n="imp_phase3_badge">Vértice</span>
+            <span class="text-[10px] font-telemetry text-gray-500 uppercase" data-i18n="imp_phase3_badge">Apex</span>
           </div>
-          <h3 class="text-sm font-bold text-white font-sans" data-i18n="imp_phase3_title">Velocidad Mínima</h3>
-          <p class="text-xs text-gray-400 leading-relaxed font-sans" data-i18n="imp_phase3_desc">
-            El punto más lento de la curva en km/h. Descubre si estás sobre-frenando el coche en la entrada o si entras pasado sacrificando la salida.
-          </p>
+          <h3 class="text-sm font-bold text-white font-sans" data-i18n="imp_phase3_title">Minimum Apex Speed</h3>
+          <p class="text-xs text-gray-400 leading-relaxed font-sans" data-i18n="imp_phase3_desc">The slowest point of the corner in km/h. Reveals whether you over-slowed the car on entry or overcooked entry sacrificing exit speed.</p>
         </div>
 
         <div class="p-4 rounded-xl bg-night-6 border border-borderDark space-y-2">
           <div class="flex items-center justify-between">
             <span class="w-6 h-6 rounded-md bg-gain/10 border border-gain/20 flex items-center justify-center text-gain font-telemetry text-xs font-bold">4</span>
-            <span class="text-[10px] font-telemetry text-gray-500 uppercase" data-i18n="imp_phase4_badge">Salida</span>
+            <span class="text-[10px] font-telemetry text-gray-500 uppercase" data-i18n="imp_phase4_badge">Exit</span>
           </div>
-          <h3 class="text-sm font-bold text-white font-sans" data-i18n="imp_phase4_title">Tracción Temprana</h3>
-          <p class="text-xs text-gray-400 leading-relaxed font-sans" data-i18n="imp_phase4_desc">
-            Pisar el acelerador a fondo mientras deshaces volante. Detecta si pisas de golpe activando el corte de TC que resta aceleración en la recta.
-          </p>
+          <h3 class="text-sm font-bold text-white font-sans" data-i18n="imp_phase4_title">Early Traction</h3>
+          <p class="text-xs text-gray-400 leading-relaxed font-sans" data-i18n="imp_phase4_desc">Applying full throttle while unwinding steering. Warns if abrupt stomping triggers TC cut intervention that robs straight-line speed.</p>
         </div>
 
       </div>
@@ -429,18 +398,12 @@
       
       <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
         <div class="space-y-2">
-          <div class="text-xs font-bold text-brand font-telemetry uppercase tracking-wider" data-i18n="hud_tag">
-            OVERLAY NATIVO A 50HZ
-          </div>
-          <h2 class="text-2xl sm:text-3xl font-black font-brand italic text-white" data-i18n="hud_title">
-            HUD Flotante de Pedales y Trail Braking
-          </h2>
-          <p class="text-sm text-gray-400 max-w-2xl font-sans" data-i18n="hud_desc">
-            Un osciloscopio en tiempo real sobre tu pantalla para ver con el rabillo del ojo cómo descomprimes el pedal de freno en cada frenada. Compilado en Go nativo sin Electron ni caídas de FPS.
-          </p>
+          <div class="text-xs font-bold text-brand font-telemetry uppercase tracking-wider" data-i18n="hud_tag">NATIVE 50HZ OVERLAY</div>
+          <h2 class="text-2xl sm:text-3xl font-black font-brand italic text-white" data-i18n="hud_title">Floating Pedal HUD & Trail Braking</h2>
+          <p class="text-sm text-gray-400 max-w-2xl font-sans" data-i18n="hud_desc">A real-time on-screen oscilloscope to monitor how you decompress the brake pedal with your peripheral vision. Pure Go native with zero FPS drops.</p>
         </div>
         <a href="hud.html" class="px-4 py-2 rounded-xl bg-night-6 hover:bg-[#1E2738] border border-borderDark text-xs font-bold text-brand hover:text-brand-light transition shrink-0 flex items-center gap-1.5 self-start md:self-auto">
-          <span data-i18n="hud_link">Ver guía y controles del HUD &rarr;</span>
+          <span data-i18n="hud_link">View HUD guide & hotkeys →</span>
         </a>
       </div>
 
@@ -457,30 +420,25 @@
           <div class="p-3.5 rounded-xl bg-night-6 border border-borderDark space-y-1">
             <div class="flex items-center gap-2">
               <span class="w-2 h-2 rounded-full bg-loss"></span>
-              <h4 class="text-xs font-bold text-white uppercase font-telemetry" data-i18n="hud_f1_title">Osciloscopio Continuo (2.5s)</h4>
+              <h4 class="text-xs font-bold text-white uppercase font-telemetry" data-i18n="hud_f1_title">Continuous Oscilloscope (2.5s)</h4>
             </div>
-            <p class="text-xs text-gray-400 font-sans" data-i18n="hud_f1_desc">
-              Grafica el recorrido de acelerador y freno con persistencia temporal. Evita el "acantilado" de soltar el freno de golpe a 0%.
-            </p>
+            <p class="text-xs text-gray-400 font-sans" data-i18n="hud_f1_desc">Traces throttle and brake with temporal persistence. Eliminates the "brake release cliff" of dumping the pedal immediately to 0%.</p>
           </div>
 
           <div class="p-3.5 rounded-xl bg-night-6 border border-borderDark space-y-1">
             <div class="flex items-center gap-2">
               <span class="w-2 h-2 rounded-full bg-brand"></span>
-              <h4 class="text-xs font-bold text-white uppercase font-telemetry" data-i18n="hud_f2_title">Detección de Trail Braking</h4>
+              <h4 class="text-xs font-bold text-white uppercase font-telemetry" data-i18n="hud_f2_title">Trail Braking Detection</h4>
             </div>
-            <p class="text-xs text-gray-400 font-sans" data-i18n="hud_f2_desc">
-              Resalta el instante en que mantienes entre un 10% y un 60% de presión mientras metes grados de dirección hacia el ápice.
-            </p>
+            <p class="text-xs text-gray-400 font-sans" data-i18n="hud_f2_desc">Dynamically lights up when maintaining 10% to 60% brake pressure while feeding in steering lock toward the apex.</p>
           </div>
 
           <div class="p-3.5 rounded-xl bg-night-6 border border-borderDark space-y-1">
             <div class="flex items-center gap-2">
               <span class="w-2 h-2 rounded-full bg-comp"></span>
-              <h4 class="text-xs font-bold text-white uppercase font-telemetry" data-i18n="hud_f3_title">Control de Radio & Pep</h4>
+              <h4 class="text-xs font-bold text-white uppercase font-telemetry" data-i18n="hud_f3_title">Pit Radio & Pep Control</h4>
             </div>
-            <p class="text-xs text-gray-400 font-sans" data-i18n="hud_f3_desc">
-              Indicador de volumen y tecla de mute rápido (<kbd class="px-1.5 py-0.2 rounded bg-night-8 text-brand">M</kbd>) para silenciar o reactivar los avisos de voz al vuelo.
+            <p class="text-xs text-gray-400 font-sans" data-i18n="hud_f3_desc">Volume level and quick mute hotkey (M) to silence or resume voice feedback on the fly.</kbd>) para silenciar o reactivar los avisos de voz al vuelo.
             </p>
           </div>
         </div>
@@ -496,22 +454,17 @@
       
       <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
         <div class="space-y-2">
-          <div class="text-xs font-bold text-brand font-telemetry uppercase tracking-wider" data-i18n="launcher_tag">
-            SUPERVISOR NATIVO Y RADIO EN PISTA
-          </div>
-          <h2 class="text-2xl sm:text-3xl font-black font-brand italic text-white" data-i18n="launcher_title">
-            IdoRacing Launcher y Pep Spotter
-          </h2>
-          <p class="text-sm text-gray-400 max-w-2xl font-sans" data-i18n="launcher_desc">
-            Un único supervisor central (<code class="text-gray-300">idoracing-launcher</code>) gestiona en segundo plano el grabador a 50Hz, el HUD de pedales, las luces Moza y la voz de radio de Pep sin interferir con tu juego.
+          <div class="text-xs font-bold text-brand font-telemetry uppercase tracking-wider" data-i18n="launcher_tag">NATIVE SUPERVISOR & TRACKSIDE RADIO</div>
+          <h2 class="text-2xl sm:text-3xl font-black font-brand italic text-white" data-i18n="launcher_title">IdoRacing Launcher and Pep Spotter</h2>
+          <p class="text-sm text-gray-400 max-w-2xl font-sans" data-i18n="launcher_desc">A single central supervisor (idoracing-launcher) manages the 50Hz telemetry recorder, pedal HUD, Moza lights, and Pep pit radio in the background.</code>) gestiona en segundo plano el grabador a 50Hz, el HUD de pedales, las luces Moza y la voz de radio de Pep sin interferir con tu juego.
           </p>
         </div>
         <div class="flex items-center gap-2 shrink-0">
           <a href="launcher.html" class="px-3.5 py-2 rounded-xl bg-night-6 hover:bg-[#1E2738] border border-borderDark text-xs font-bold text-brand hover:text-brand-light transition">
-            <span data-i18n="launcher_link">Guía Launcher &rarr;</span>
+            <span data-i18n="launcher_link">Launcher Guide →</span>
           </a>
           <a href="coach-pep.html" class="px-3.5 py-2 rounded-xl bg-night-6 hover:bg-[#1E2738] border border-borderDark text-xs font-bold text-comp hover:text-[#C258FF] transition">
-            <span data-i18n="pep_link">Guía Pep Spotter &rarr;</span>
+            <span data-i18n="pep_link">Pep Spotter Guide →</span>
           </a>
         </div>
       </div>
@@ -522,7 +475,7 @@
         <div class="rounded-xl overflow-hidden border border-borderDark bg-[#0A0D14] flex flex-col">
           <div class="px-4 py-2.5 bg-night-8 border-b border-borderDark flex items-center justify-between text-xs font-telemetry">
             <span class="text-white font-semibold">idoracing-launcher.json</span>
-            <span class="text-gray-500" data-i18n="launcher_cfg_label">Configuración Central</span>
+            <span class="text-gray-500" data-i18n="launcher_cfg_label">Central Config</span>
           </div>
           <pre class="p-4 text-xs font-telemetry text-gray-200 overflow-x-auto leading-relaxed flex-1"><code>{
   "subsystems": {
@@ -539,34 +492,26 @@
     "language": "en"
   }
 }</code></pre>
-          <div class="p-3 bg-night-8/80 border-t border-borderDark text-[11px] font-telemetry text-gray-400" data-i18n="launcher_cfg_footer">
-            Resolución jerárquica: ./ → data/ → ~/.config/idoracing/ con fallback seguro en memoria.
-          </div>
+          <div class="p-3 bg-night-8/80 border-t border-borderDark text-[11px] font-telemetry text-gray-400" data-i18n="launcher_cfg_footer">Hierarchical resolution: ./ → data/ → ~/.config/idoracing/ with safe in-memory fallback.</div>
         </div>
 
         <!-- Overrides & Pep Highlights -->
         <div class="space-y-3 flex flex-col justify-between">
           <div class="p-4 rounded-xl bg-night-6 border border-borderDark space-y-2">
-            <span class="text-xs font-bold text-brand font-telemetry uppercase" data-i18n="launcher_cli_title">Overrides de Sesión por Terminal</span>
-            <p class="text-xs text-gray-400" data-i18n="launcher_cli_desc">
-              Anula cualquier subsistema temporalmente con flags sencillos sin editar el archivo:
-            </p>
+            <span class="text-xs font-bold text-brand font-telemetry uppercase" data-i18n="launcher_cli_title">CLI Session Overrides</span>
+            <p class="text-xs text-gray-400" data-i18n="launcher_cli_desc">Temporarily disable any subsystem via simple terminal flags without editing the config file:</p>
             <div class="grid grid-cols-2 gap-2 text-[11px] font-telemetry">
-              <div class="p-2 rounded bg-night-8 border border-white/5 text-gray-300"><code>-no-hud</code> <span data-i18n="flag_no_hud">(sin overlay)</span></div>
-              <div class="p-2 rounded bg-night-8 border border-white/5 text-gray-300"><code>-no-spotter</code> <span data-i18n="flag_no_spotter">(sin radio)</span></div>
-              <div class="p-2 rounded bg-night-8 border border-white/5 text-gray-300"><code>-no-moza</code> <span data-i18n="flag_no_moza">(sin LEDs)</span></div>
-              <div class="p-2 rounded bg-night-8 border border-white/5 text-gray-300"><code>-status</code> <span data-i18n="flag_status">(diagnóstico)</span></div>
+              <div class="p-2 rounded bg-night-8 border border-white/5 text-gray-300"><code>-no-hud</code> <span data-i18n="flag_no_hud">(no overlay)</span></div>
+              <div class="p-2 rounded bg-night-8 border border-white/5 text-gray-300"><code>-no-spotter</code> <span data-i18n="flag_no_spotter">(mute radio)</span></div>
+              <div class="p-2 rounded bg-night-8 border border-white/5 text-gray-300"><code>-no-moza</code> <span data-i18n="flag_no_moza">(no LEDs)</span></div>
+              <div class="p-2 rounded bg-night-8 border border-white/5 text-gray-300"><code>-status</code> <span data-i18n="flag_status">(diagnostics)</span></div>
             </div>
           </div>
 
           <div class="p-4 rounded-xl bg-night-6 border border-borderDark space-y-2">
-            <span class="text-xs font-bold text-comp font-telemetry uppercase" data-i18n="launcher_pep_title">Pep: Spotter 100% Offline en Pista</span>
-            <p class="text-xs text-gray-400" data-i18n="launcher_pep_desc">
-              Clips de voz locales pregrabados en español e inglés. Te avisa a 250m de curva sobre deltas de frenada, velocidad mínima y presiones de neumáticos (26.5-27.0 psi en ACC).
-            </p>
-            <div class="text-[11px] font-telemetry text-gray-500" data-i18n="launcher_pep_note">
-              Al volver al garaje, Pep puede sintetizar tu stint con modelos locales de IA en tu PC (Ollama / DeepSeek).
-            </div>
+            <span class="text-xs font-bold text-comp font-telemetry uppercase" data-i18n="launcher_pep_title">Pep: 100% Offline Trackside Spotter</span>
+            <p class="text-xs text-gray-400" data-i18n="launcher_pep_desc">Pre-recorded local voice cues in English and Spanish. Alerts you 250m before corners about braking deltas, apex speed, and tyre pressures (26.5-27.0 psi in ACC).</p>
+            <div class="text-[11px] font-telemetry text-gray-500" data-i18n="launcher_pep_note">Back in the garage, Pep can synthesize your stint using local AI models on your PC (Ollama / DeepSeek).</div>
           </div>
         </div>
 
@@ -580,15 +525,9 @@
     <div class="max-w-5xl mx-auto space-y-8">
       
       <div class="space-y-2">
-        <div class="text-xs font-bold text-brand font-telemetry uppercase tracking-wider" data-i18n="sims_tag">
-          SIMULADORES Y PROTOCOLOS
-        </div>
-        <h2 class="text-2xl sm:text-3xl font-black font-brand italic text-white" data-i18n="sims_title">
-          Fidelidad técnica según cada juego
-        </h2>
-        <p class="text-sm text-gray-400 max-w-2xl" data-i18n="sims_desc">
-          Nos conectamos directamente a la memoria compartida o sockets UDP oficiales de cada simulador, sin inventar datos mecánicos inexistentes.
-        </p>
+        <div class="text-xs font-bold text-brand font-telemetry uppercase tracking-wider" data-i18n="sims_tag">SIMULATORS & PROTOCOLS</div>
+        <h2 class="text-2xl sm:text-3xl font-black font-brand italic text-white" data-i18n="sims_title">Technical fidelity simulator by simulator</h2>
+        <p class="text-sm text-gray-400 max-w-2xl" data-i18n="sims_desc">Direct integration with official shared memory pages and UDP sockets, with zero fabricated mechanical figures.</p>
       </div>
 
       <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3.5">
@@ -599,9 +538,7 @@
             <span class="text-sm font-bold text-white">Assetto Corsa Competizione</span>
             <span class="text-[10px] font-telemetry px-1.5 py-0.5 rounded bg-brand/10 text-brand">Shared Memory</span>
           </div>
-          <p class="text-xs text-gray-400" data-i18n="sim_acc_desc">
-            Física completa a 50Hz (fuerzas G, pedales, recorridos de suspensión, presiones dinámicas de neumáticos) y lectura directa de archivos de setup de garaje.
-          </p>
+          <p class="text-xs text-gray-400" data-i18n="sim_acc_desc">Full 50Hz physics (G-forces, pedals, suspension travel, dynamic tyre pressures) plus direct parsing of garage setup files.</p>
         </div>
 
         <!-- LMU -->
@@ -610,9 +547,7 @@
             <span class="text-sm font-bold text-white">Le Mans Ultimate</span>
             <span class="text-[10px] font-telemetry px-1.5 py-0.5 rounded bg-comp/10 text-comp">rF2 Plugin</span>
           </div>
-          <p class="text-xs text-gray-400" data-i18n="sim_lmu_desc">
-            Conexión con el plugin de memoria compartida oficial. Resuelve el vehículo del jugador en parrillas multiclase WEC (Hypercar, LMP2, GT3) sin truncar buffers.
-          </p>
+          <p class="text-xs text-gray-400" data-i18n="sim_lmu_desc">Official rFactor 2 shared memory plugin integration. Automatically resolves the player vehicle across multi-class WEC grids (Hypercar, LMP2, GT3).</p>
         </div>
 
         <!-- AC EVO -->
@@ -621,42 +556,34 @@
             <span class="text-sm font-bold text-white">Assetto Corsa EVO</span>
             <span class="text-[10px] font-telemetry px-1.5 py-0.5 rounded bg-gain/10 text-gain">Early Access</span>
           </div>
-          <p class="text-xs text-gray-400" data-i18n="sim_evo_desc">
-            Grabación de física en pista viva, neumáticos y pedales. Soporte para setups propietarios en formato binario .carsetup.
-          </p>
+          <p class="text-xs text-gray-400" data-i18n="sim_evo_desc">Live track physics, tyre telemetry, and pedal inputs. Supports proprietary binary .carsetup files.</p>
         </div>
 
         <!-- Rally Points -->
         <div class="p-3.5 rounded-xl bg-night-6 border border-borderDark space-y-1.5">
           <div class="flex items-center justify-between">
             <span class="text-sm font-bold text-white">AC Rally & DiRT 2.0 / WRC</span>
-            <span class="text-[10px] font-telemetry px-1.5 py-0.5 rounded bg-yellow-400/10 text-yellow-400" data-i18n="sim_rally_badge">Punto a Punto</span>
+            <span class="text-[10px] font-telemetry px-1.5 py-0.5 rounded bg-yellow-400/10 text-yellow-400" data-i18n="sim_rally_badge">Point-to-Point</span>
           </div>
-          <p class="text-xs text-gray-400" data-i18n="sim_rally_desc">
-            Cálculo genérico de distancia por desplazamiento sin requerir trazados cerrados. Registra tramos lineales completos desde la salida hasta la meta.
-          </p>
+          <p class="text-xs text-gray-400" data-i18n="sim_rally_desc">Displacement-based distance integration without requiring closed-loop circuits. Records linear rally stages from start to finish.</p>
         </div>
 
         <!-- AC1 -->
         <div class="p-3.5 rounded-xl bg-night-6 border border-borderDark space-y-1.5">
           <div class="flex items-center justify-between">
             <span class="text-sm font-bold text-white">Assetto Corsa 1</span>
-            <span class="text-[10px] font-telemetry px-1.5 py-0.5 rounded bg-white/10 text-gray-300" data-i18n="sim_ac1_badge">Clásico</span>
+            <span class="text-[10px] font-telemetry px-1.5 py-0.5 rounded bg-white/10 text-gray-300" data-i18n="sim_ac1_badge">Classic</span>
           </div>
-          <p class="text-xs text-gray-400" data-i18n="sim_ac1_desc">
-            Memoria compartida estándar de Kunos para circuito y lectura de reglajes mecánicos en formato .ini.
-          </p>
+          <p class="text-xs text-gray-400" data-i18n="sim_ac1_desc">Standard Kunos shared memory for circuit telemetry and mechanical setup parsing from .ini files.</p>
         </div>
 
         <!-- MoTeC Compatibility -->
         <div class="p-3.5 rounded-xl bg-night-6 border border-borderDark space-y-1.5">
           <div class="flex items-center justify-between">
-            <span class="text-sm font-bold text-white" data-i18n="sim_motec_title">Importador MoTeC</span>
+            <span class="text-sm font-bold text-white" data-i18n="sim_motec_title">MoTeC Importer</span>
             <span class="text-[10px] font-telemetry px-1.5 py-0.5 rounded bg-blue-400/10 text-blue-400">.ld / .ldx</span>
           </div>
-          <p class="text-xs text-gray-400" data-i18n="sim_motec_desc">
-            Lector binario para importar archivos generados por herramientas como MoTeC i2 Pro y visualizarlos en el interfaz web de IdoRacing sin conversiones previas.
-          </p>
+          <p class="text-xs text-gray-400" data-i18n="sim_motec_desc">Binary parser to import .ld / .ldx logs generated by tools like MoTeC i2 Pro and inspect them directly in the IdoRacing web UI.</p>
         </div>
 
       </div>
@@ -669,12 +596,8 @@
     <div class="max-w-4xl mx-auto space-y-8">
       
       <div class="text-center space-y-2">
-        <h2 class="text-2xl sm:text-3xl font-black font-brand italic text-white" data-i18n="dl_title">
-          Descargas y Puesta en Marcha
-        </h2>
-        <p class="text-sm text-gray-400 max-w-xl mx-auto" data-i18n="dl_desc">
-          Binarios precompilados de la última versión estable (v0.4.0) listos para usar sin necesidad de compilar código fuente.
-        </p>
+        <h2 class="text-2xl sm:text-3xl font-black font-brand italic text-white" data-i18n="dl_title">Downloads & Quick Setup</h2>
+        <p class="text-sm text-gray-400 max-w-xl mx-auto" data-i18n="dl_desc">Precompiled standalone binaries for the latest release (v0.4.0), ready to run without manual building.</p>
       </div>
 
       <!-- Download Cards Grid -->
@@ -691,13 +614,11 @@
               <span class="text-xs text-gray-400 font-telemetry">amd64 / x86_64</span>
             </div>
           </div>
-          <p class="text-xs text-gray-400" data-i18n="dl_linux_desc">
-            Incluye el supervisor nativo idoracing-launcher, el osciloscopio HUD idoracing-hud y el grabador Proton.
-          </p>
+          <p class="text-xs text-gray-400" data-i18n="dl_linux_desc">Includes the native idoracing-launcher supervisor, idoracing-hud pedal oscilloscope, and Proton shared-memory recorder.</p>
           <a href="https://github.com/idoracing/idoracing/releases/latest/download/idoracing-linux-amd64.tar.gz" 
              class="w-full py-2 px-3 rounded-lg bg-brand hover:bg-brand-light text-night-1 font-bold text-xs transition flex items-center justify-center gap-2">
             <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"/></svg>
-            <span data-i18n="dl_linux_btn">Descargar idoracing-linux-amd64.tar.gz</span>
+            <span data-i18n="dl_linux_btn">Download idoracing-linux-amd64.tar.gz</span>
           </a>
         </div>
 
@@ -708,17 +629,15 @@
               <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"/></svg>
             </div>
             <div>
-              <h3 class="text-base font-bold text-white" data-i18n="dl_win_title">Windows (Nativo)</h3>
+              <h3 class="text-base font-bold text-white" data-i18n="dl_win_title">Windows (Native)</h3>
               <span class="text-xs text-gray-400 font-telemetry">Windows 10 / 11 64-bit</span>
             </div>
           </div>
-          <p class="text-xs text-gray-400" data-i18n="dl_win_desc">
-            Ejecutable silencioso de fondo sin ventanas molestas de terminal (idoracing-recorder.exe).
-          </p>
+          <p class="text-xs text-gray-400" data-i18n="dl_win_desc">Silent background executable without intrusive terminal windows (idoracing-recorder.exe).</p>
           <a href="https://github.com/idoracing/idoracing/releases/latest/download/idoracing-windows-amd64.zip" 
              class="w-full py-2 px-3 rounded-lg bg-comp hover:bg-[#C258FF] text-white font-bold text-xs transition flex items-center justify-center gap-2">
             <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"/></svg>
-            <span data-i18n="dl_win_btn">Descargar idoracing-windows-amd64.zip</span>
+            <span data-i18n="dl_win_btn">Download idoracing-windows-amd64.zip</span>
           </a>
         </div>
 
@@ -727,21 +646,17 @@
       <!-- Quickstart Steam Launch Option -->
       <div id="quickstart" class="p-5 rounded-xl bg-night-6 border border-borderDark space-y-3">
         <div class="flex items-center justify-between">
-          <span class="text-xs font-bold text-brand font-telemetry uppercase tracking-wider" data-i18n="qs_title">
-            OPCIÓN DE LANZAMIENTO EN STEAM (LINUX)
-          </span>
-          <span class="text-[11px] text-gray-400 font-telemetry" data-i18n="qs_path">Propiedades > General > Opciones de Lanzamiento</span>
+          <span class="text-xs font-bold text-brand font-telemetry uppercase tracking-wider" data-i18n="qs_title">STEAM LAUNCH OPTIONS (LINUX)</span>
+          <span class="text-[11px] text-gray-400 font-telemetry" data-i18n="qs_path">Properties > General > Launch Options</span>
         </div>
         <div class="bg-night-1 border border-borderDark rounded-lg p-2.5 flex items-center justify-between gap-3 font-telemetry text-xs text-gray-200">
           <code class="overflow-x-auto whitespace-nowrap text-brand">gamemoderun /path/to/idoracing/recorder/bin/idoracing-launcher %command%</code>
           <button onclick="copyLaunchCommand()" id="copy-btn" class="px-2.5 py-1 rounded bg-night-8 hover:bg-[#1E2638] text-gray-300 text-xs font-semibold shrink-0 transition flex items-center gap-1 border border-white/5">
             <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z"/></svg>
-            <span id="copy-text" data-i18n="qs_copy">Copiar</span>
+            <span id="copy-text" data-i18n="qs_copy">Copy</span>
           </button>
         </div>
-        <p class="text-xs text-gray-400 leading-relaxed font-sans" data-i18n="qs_note">
-          💡 Flags de anulación opcionales: puedes desactivar partes concretas sin tocar el JSON (ej. -no-hud, -no-moza, -no-spotter, -no-recorder). Si no existe archivo de configuración, corre automáticamente con los valores por defecto sin dar error.
-        </p>
+        <p class="text-xs text-gray-400 leading-relaxed font-sans" data-i18n="qs_note">💡 Optional session override flags: disable specific subsystems without editing JSON (e.g. -no-hud, -no-moza, -no-spotter, -no-recorder). Runs with safe in-memory defaults if no config file exists.</p>
       </div>
 
     </div>
@@ -752,42 +667,30 @@
     <div class="max-w-3xl mx-auto space-y-6">
       
       <div class="text-center space-y-1.5">
-        <h2 class="text-2xl font-black font-brand italic text-white" data-i18n="faq_title">
-          Preguntas Frecuentes
-        </h2>
-        <p class="text-xs text-gray-400" data-i18n="faq_desc">
-          Respuestas transparentes sobre requisitos y limitaciones.
-        </p>
+        <h2 class="text-2xl font-black font-brand italic text-white" data-i18n="faq_title">Frequently Asked Questions</h2>
+        <p class="text-xs text-gray-400" data-i18n="faq_desc">Transparent answers about requirements, hardware, and performance.</p>
       </div>
 
       <div class="space-y-3 text-xs">
         
         <div class="p-3.5 rounded-xl bg-night-6 border border-borderDark space-y-1">
-          <h4 class="font-bold text-white text-sm" data-i18n="faq_q1">¿Afecta a los FPS del juego mientras conduzco?</h4>
-          <p class="text-gray-400 leading-relaxed" data-i18n="faq_a1">
-            No. Mientras conduces solo está activo el binario nativo en Go (idoracing-launcher), que consume menos de 15MB de RAM y un porcentaje inapreciable de CPU. La interfaz web y el análisis en Python solo se ejecutan cuando tú decides abrirlos en el garaje.
-          </p>
+          <h4 class="font-bold text-white text-sm" data-i18n="faq_q1">Does it affect game FPS while driving?</h4>
+          <p class="text-gray-400 leading-relaxed" data-i18n="faq_a1">No. While driving, only the native Go binary (idoracing-launcher) runs, consuming under 15MB of RAM and virtually 0% CPU. The web UI and Python analysis backend only run when you open them in the garage.</p>
         </div>
 
         <div class="p-3.5 rounded-xl bg-night-6 border border-borderDark space-y-1">
-          <h4 class="font-bold text-white text-sm" data-i18n="faq_q2">¿Sustituye a un ingeniero de datos o a MoTeC?</h4>
-          <p class="text-gray-400 leading-relaxed" data-i18n="faq_a2">
-            No pretende ser un software de ingeniería profunda con 300 canales de telemetría como MoTeC i2 Pro. Su objetivo es darte respuesta en 10 segundos al terminar la tanda: decirte exactamente en qué curva pierdes tiempo, si frenaste tarde o con poco trail braking, sin tener que configurar hojas de cálculo ni proyectos complejos.
-          </p>
+          <h4 class="font-bold text-white text-sm" data-i18n="faq_q2">Does it replace a data engineer or MoTeC?</h4>
+          <p class="text-gray-400 leading-relaxed" data-i18n="faq_a2">It isn't meant to be a 300-channel aerospace suite like MoTeC i2 Pro. Its goal is to give you actionable answers within 10 seconds of finishing a stint: showing which corner costs you time, whether you braked early or lacked trail braking, with zero complex worksheet setup.</p>
         </div>
 
         <div class="p-3.5 rounded-xl bg-night-6 border border-borderDark space-y-1">
-          <h4 class="font-bold text-white text-sm" data-i18n="faq_q3">¿Funciona en local y sin conexión a internet?</h4>
-          <p class="text-gray-400 leading-relaxed" data-i18n="faq_a3">
-            Sí. Todo el flujo de grabación, el osciloscopio HUD de pedales, las luces Moza y los avisos de voz de curvas funcionan 100% en local y sin conexión. Para la parte de debrief en garaje, puedes conectar un modelo local gratuito mediante Ollama (qwen2.5, llama3) sin enviar datos a servidores externos.
-          </p>
+          <h4 class="font-bold text-white text-sm" data-i18n="faq_q3">Does it work locally and offline?</h4>
+          <p class="text-gray-400 leading-relaxed" data-i18n="faq_a3">Yes. Recording, the pedal HUD oscilloscope, Moza shift lights, and trackside voice cues run 100% locally and offline. For garage debriefs, you can connect a free local model via Ollama (qwen2.5, llama3) without sending data to external servers.</p>
         </div>
 
         <div class="p-3.5 rounded-xl bg-night-6 border border-borderDark space-y-1">
-          <h4 class="font-bold text-white text-sm" data-i18n="faq_q4">¿Qué volantes y pedales son compatibles?</h4>
-          <p class="text-gray-400 leading-relaxed" data-i18n="faq_a4">
-            Cualquiera. El grabador lee directamente la física del simulador (freno, acelerador, dirección, marchas), por lo que funciona tanto con pedales de célula de carga como potenciómetros o mando. El módulo de luces de revoluciones por serie está adaptado específicamente a aros y bases Moza Racing en Linux.
-          </p>
+          <h4 class="font-bold text-white text-sm" data-i18n="faq_q4">Which steering wheels and pedals are supported?</h4>
+          <p class="text-gray-400 leading-relaxed" data-i18n="faq_a4">Any hardware. The recorder reads physics directly from the simulator (brake, throttle, steering, gears), working with load-cell pedals, potentiometers, or gamepads. The USB serial RPM shift-lights module specifically targets Moza Racing wheelbases on Linux.</p>
         </div>
 
       </div>
@@ -801,7 +704,7 @@
       <div class="flex items-center gap-2">
         <span class="font-brand text-sm italic text-white font-bold">IDORACING</span>
         <span class="text-gray-600">·</span>
-        <span data-i18n="footer_license">Código Abierto bajo Licencia MIT</span>
+        <span data-i18n="footer_license">Open Source under MIT License</span>
       </div>
       <div class="flex items-center gap-4">
         <a href="https://github.com/idoracing/idoracing" class="hover:text-brand transition">GitHub</a>
@@ -816,7 +719,7 @@
     const screenshots = {
       telemetry: {
         src: 'screenshots/telemetry-overview.png',
-        caption_es: 'Vista completa de canales: velocidad, delta frente a la vuelta de referencia, trazas de acelerador/freno y ángulo de volante.',
+        caption_es: 'Full channel telemetry: speed, delta against reference lap, throttle/brake pedal traces and steering angle.',
         caption_en: 'Full channel telemetry: speed, delta against reference lap, throttle/brake pedal traces and steering angle.'
       },
       hud: {
@@ -1117,6 +1020,10 @@
           el.innerText = dict[key];
         }
       });
+
+      document.title = lang === 'es'
+        ? 'IdoRacing Analytics · Telemetría y Asistencia Técnica para SimRacing'
+        : 'IdoRacing Analytics · 50Hz SimRacing Telemetry, Pedal HUD & Trackside Engineering';
 
       // Update lang toggle buttons
       const esBtn = document.getElementById('lang-es');
